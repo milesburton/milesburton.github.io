@@ -1,0 +1,99 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+
+// Mirelight's game server runs on the homelab (the repository is private), so this page is a
+// static front door: every button goes to the game itself.
+const GAME = 'https://mirelight.milesburton.com/';
+
+const personas = [
+	{ id: 'newcomer', name: 'Wren', title: 'Fresh off the ferry', text: 'Level 1 with a rusty billhook. The whole fen ahead of you.' },
+	{ id: 'hunter', name: 'Tobin', title: 'Seasoned hunter', text: 'Level 5, decent gear and gold in the bank.' },
+	{ id: 'challenger', name: 'Maud', title: "Warden's challenger", text: 'Level 9 and ready to duel a Warden today.' },
+	{ id: 'champion', name: 'Corvin', title: 'Champion of Hollowmere', text: 'Level 12. The Drowned King is waiting.' },
+];
+
+const features = [
+	['A shared town', 'Everyone plays in the same Hollowmere: one Chronicle of deeds and deaths, talk in the square and the inn, and a leaderboard.'],
+	['Daily rhythm', 'Twenty hunts a day in the Mire. Wade the shallows or venture deep for richer, deadlier prey.'],
+	['Wardens and a King', 'Beat eleven Wardens to climb to level 12, then face the Drowned King and be rekindled stronger.'],
+	['Original art and world', 'Every place, creature and character was written for Mirelight, with painted art generated on the homelab GPU.'],
+];
+---
+
+<Layout title="Mirelight · Miles Burton" description="An original multiplayer fantasy adventure in a lantern-lit fen town. Play in the browser or try a demo character.">
+	<main class="shell">
+	<PageHeader kicker="Projects · Game" title="Mirelight">
+		<Fragment slot="intro">An original browser game I'm building, with its own world and art.</Fragment>
+	</PageHeader>
+	<section class="ml-hero" style="background-image:url('/mirelight/title.webp')">
+		<div class="ml-hero-text">
+			<p class="ml-kicker">Browser game · Early access</p>
+			<h2>Keep the lanterns lit</h2>
+			<p>
+				A multiplayer fantasy adventure in Hollowmere, a town on stilts at the edge of an endless fen. Hunt in the Mire,
+				prove yourself to the Wardens and face the Drowned King beneath the Black Water.
+			</p>
+			<div class="ml-actions">
+				<a class="ml-button" href={GAME}>Play now</a>
+				<a class="ml-button ml-secondary" href={`${GAME}#demo`}>Try a demo character</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="ml-section">
+		<h2>Jump in at any stage</h2>
+		<p>Pick a demo character and get your own copy to play. Keep it later with a username and password.</p>
+		<div class="ml-personas">
+			{personas.map((p) => (
+				<a class="ml-persona" href={`${GAME}#demo`}>
+					<img src={`/mirelight/persona-${p.id}.webp`} alt={`${p.name}, ${p.title}`} width="512" height="512" loading="lazy" />
+					<strong>{p.title}</strong>
+					<span>{p.text}</span>
+				</a>
+			))}
+		</div>
+	</section>
+
+	<section class="ml-section ml-features">
+		{features.map(([title, text]) => (
+			<div class="ml-feature">
+				<h3>{title}</h3>
+				<p>{text}</p>
+			</div>
+		))}
+	</section>
+
+	<section class="ml-section ml-gallery">
+		<img src="/mirelight/mire.webp" alt="The Mire: a misty swamp with a broken boardwalk and will-o-wisp lights" loading="lazy" width="1344" height="768" />
+		<img src="/mirelight/ysolde.webp" alt="Ysolde of the Weir, a duellist Warden with a rapier" loading="lazy" width="512" height="512" />
+		<img src="/mirelight/drowned-king.webp" alt="The Drowned King rising from the Black Water" loading="lazy" width="512" height="512" />
+	</section>
+
+	<p class="ml-note">
+		Mirelight is early and changing quickly. It runs on my homelab, so expect the occasional quiet day in the fen.
+	</p>
+	</main>
+</Layout>
+
+<style>
+	.ml-hero { background-size: cover; background-position: center; border-radius: 12px; min-height: 420px; display: flex; align-items: flex-end; overflow: hidden; margin: 1rem 0 2rem; }
+	.ml-hero-text { padding: 2rem; background: linear-gradient(transparent, rgb(8 16 17 / 0.92) 35%); color: #f1ead8; width: 100%; }
+	.ml-hero-text h2 { margin: 0.2rem 0 0.6rem; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #ffcf7a; }
+	.ml-hero-text p { max-width: 46rem; color: #e9e3d3; }
+	.ml-hero-text .ml-kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem; color: #ffcf7a; margin: 0; }
+	.ml-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1rem; }
+	.ml-button { background: linear-gradient(#f3c06a, #d79432); color: #1b1307; padding: 0.6rem 1.2rem; border-radius: 8px; text-decoration: none; font-weight: 600; }
+	.ml-button.ml-secondary { background: transparent; color: #ffcf7a; border: 1px solid #ffcf7a; }
+	.ml-section { margin: 2rem 0; }
+	.ml-personas { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+	.ml-persona { display: grid; gap: 0.3rem; text-decoration: none; color: inherit; }
+	.ml-persona img { width: 100%; height: auto; border-radius: 8px; }
+	.ml-persona span { opacity: 0.8; font-size: 0.95rem; }
+	.ml-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; }
+	.ml-feature h3 { margin: 0 0 0.3rem; }
+	.ml-gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 0.8rem; }
+	.ml-gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+	@media (max-width: 700px) { .ml-gallery { grid-template-columns: 1fr; } }
+	.ml-note { opacity: 0.75; font-size: 0.95rem; }
+</style>
