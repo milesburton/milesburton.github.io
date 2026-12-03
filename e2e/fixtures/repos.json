@@ -716,17 +716,6 @@
   },
   {
     "archived": false,
-    "description": "🛠️WIP. Can I build an mutiplayer RPG? ",
-    "fork": false,
-    "html_url": "https://github.com/milesburton/Legend-of-the-green-dragon-2025",
-    "language": "TypeScript",
-    "name": "Legend-of-the-green-dragon-2025",
-    "private": false,
-    "pushed_at": "2026-04-12T15:34:15Z",
-    "stargazers_count": 0
-  },
-  {
-    "archived": false,
     "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
     "fork": true,
     "html_url": "https://github.com/milesburton/MeshCore",
