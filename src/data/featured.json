@@ -1,44 +1,197 @@
 [
 	{
+		"repo": "hexus-archive",
+		"title": "Hexus Archive",
+		"category": "Community · Live",
+		"description": "A forum for former Hexus.net members, styled after the original vBulletin board, with hundreds of thousands of old posts recovered from public web archives. Open for new members, with moderation and two-factor sign-in.",
+		"tags": [
+			"TypeScript",
+			"Express",
+			"SQLite"
+		],
+		"liveHref": "https://hexusarchive.milesburton.com/",
+		"image": "hexus-archive",
+		"imageAlt": "Hexus Archive home page listing the recovered Hexus.net forum boards",
+		"screenshot": {
+			"url": "https://hexusarchive.milesburton.com/",
+			"waitMs": 1500
+		}
+	},
+	{
+		"repo": "mirelight",
+		"title": "Mirelight",
+		"category": "Game · Multiplayer",
+		"description": "A multiplayer text RPG set in a misty fenland town. Hunt in the Mire, fight in the arena and chat with AI-powered townsfolk, in the browser or on Discord.",
+		"tags": [
+			"TypeScript",
+			"Multiplayer",
+			"AI"
+		],
+		"liveHref": "https://mirelight.milesburton.com/",
+		"discordHref": "https://discord.gg/NN2eFBhrz",
+		"image": "mirelight",
+		"imageAlt": "Mirelight's landing page in the browser",
+		"screenshot": {
+			"url": "https://mirelight.milesburton.com/",
+			"waitMs": 6000
+		}
+	},
+	{
 		"repo": "veta-trading-platform",
 		"title": "VETA Trading Platform",
 		"category": "Finance · In progress",
 		"description": "A near-real-world trading platform for paper-trading algorithmic strategies against simulated and real market data, built to help people learn market dynamics without risking capital.",
-		"tags": ["TypeScript", "Trading", "WIP"],
+		"tags": [
+			"TypeScript",
+			"Trading",
+			"WIP"
+		],
 		"liveHref": "https://veta.mnetcs.com/",
 		"image": "veta-dashboard",
 		"imageAlt": "VETA trading terminal showing a live market ladder, orders, and positions panels",
-		"screenshot": { "url": "https://veta.mnetcs.com/", "clickText": "Rajesh Patel", "waitMs": 6000 }
+		"screenshot": {
+			"url": "https://veta.mnetcs.com/",
+			"clickText": "Rajesh Patel",
+			"waitMs": 6000
+		}
 	},
 	{
-		"repo": "night-watch",
-		"title": "Night Watch",
-		"category": "Open Source · SDR",
-		"description": "A satellite ground station app for METEOR-M LRPT and ISS SSTV reception, with live pass tracking, an FFT waterfall, and automatic scheduling. Docker-ready for Raspberry Pi 4/5.",
-		"tags": ["TypeScript", "SDR", "Raspberry Pi"],
-		"image": "night-watch",
-		"imageAlt": "Night Watch satellite ground station dashboard showing live tracking and an FFT waterfall",
-		"screenshot": null
+		"repo": "ashen-convoy",
+		"title": "Ashen Convoy",
+		"category": "Game · Browser",
+		"description": "An isometric real-time strategy game in lunar orbit: command a battered carrier and her escorts, and hold off waves of attackers for five minutes while the convoy's jump drives spool.",
+		"tags": [
+			"TypeScript",
+			"three.js",
+			"RTS"
+		],
+		"liveHref": "https://milesburton.com/ashen-convoy/",
+		"image": "ashen-convoy",
+		"imageAlt": "Ashen Convoy fleet battle in lunar orbit, seen from an isometric camera",
+		"screenshot": {
+			"url": "https://milesburton.com/ashen-convoy/",
+			"waitMs": 5000
+		}
+	},
+	{
+		"repo": "buggy-racer-2027",
+		"title": "Buggy Racer 2027",
+		"category": "Game · Browser",
+		"description": "A retro arcade off-road racer in the style of mid-80s cabinets: race the clock, grab flags, jump logs and reach each checkpoint for more time. Keyboard or touch.",
+		"tags": [
+			"TypeScript",
+			"Arcade",
+			"Pixel art"
+		],
+		"liveHref": "https://milesburton.com/buggy-racer-2027/",
+		"image": "buggy-racer-2027",
+		"imageAlt": "Buggy Racer 2027 title screen in mid-80s pixel art",
+		"screenshot": {
+			"url": "https://milesburton.com/buggy-racer-2027/",
+			"waitMs": 3000
+		}
+	},
+	{
+		"repo": "pebblefolk",
+		"title": "Pebblefolk",
+		"category": "Game · Puzzle",
+		"description": "A browser puzzle game: little pebblefolk walk blindly forward, and you hand out jobs (blockers, diggers, builders) to get enough of them home through the door.",
+		"tags": [
+			"TypeScript",
+			"Puzzle",
+			"Canvas"
+		],
+		"liveHref": "https://milesburton.com/pebblefolk/",
+		"image": "pebblefolk",
+		"imageAlt": "A Pebblefolk level with pebblefolk walking across the terrain",
+		"screenshot": {
+			"url": "https://milesburton.com/pebblefolk/",
+			"waitMs": 3000
+		}
+	},
+	{
+		"repo": "canopy-raid",
+		"title": "Canopy Raid",
+		"category": "Game · Browser",
+		"description": "A jungle helicopter strike mission presented like a flight simulator, with rules in the spirit of early-90s console strike games. Models are built in code and sound is synthesised.",
+		"tags": [
+			"TypeScript",
+			"WebGL",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/canopy-raid/",
+		"image": "canopy-raid",
+		"imageAlt": "Canopy Raid title screen over a jungle landscape",
+		"screenshot": {
+			"url": "https://milesburton.com/canopy-raid/",
+			"waitMs": 5000
+		}
+	},
+	{
+		"repo": "aid-airlift",
+		"title": "Somalia Relief Airlift",
+		"category": "Education · Simulation",
+		"description": "A self-playing isometric view of Somalia from the 1992 famine relief airlift to the withdrawal from Mogadishu, built from real data for teaching adults how aid reaches a crisis.",
+		"tags": [
+			"TypeScript",
+			"WebGL",
+			"History"
+		],
+		"liveHref": "https://milesburton.com/aid-airlift/",
+		"image": "aid-airlift",
+		"imageAlt": "Isometric map of Somalia showing relief flights and aid sites",
+		"screenshot": {
+			"url": "https://milesburton.com/aid-airlift/",
+			"waitMs": 15000
+		}
+	},
+	{
+		"repo": "checkout-simulator",
+		"title": "Checkout Simulator",
+		"category": "Simulation",
+		"description": "A browser simulation of how self-service checkouts affect a supermarket's revenue and customer satisfaction over a whole trading day, with twelve preset scenarios.",
+		"tags": [
+			"TypeScript",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/checkout-simulator/",
+		"image": "checkout-simulator",
+		"imageAlt": "Checkout Simulator showing a supermarket floor with manned and self-service tills",
+		"screenshot": {
+			"url": "https://milesburton.com/checkout-simulator/",
+			"waitMs": 3000
+		}
 	},
 	{
 		"repo": "esheep",
 		"title": "esheep",
 		"category": "Open Source · Desktop",
 		"description": "A desktop sheep you can grab and toss. Electron and TypeScript, with a thoroughly tested core and a playable browser demo.",
-		"tags": ["TypeScript", "Electron", "Playwright"],
+		"tags": [
+			"TypeScript",
+			"Electron",
+			"Playwright"
+		],
 		"liveHref": "https://milesburton.com/esheep/",
 		"image": "esheep",
 		"imageAlt": "A pixel-art sheep walking across a desktop in the esheep browser demo",
-		"screenshot": { "url": "https://milesburton.com/esheep/", "waitMs": 2500 }
+		"screenshot": {
+			"url": "https://milesburton.com/esheep/",
+			"waitMs": 2500
+		}
 	},
 	{
-		"repo": "two-meter-watch",
-		"title": "Two Meter Watch",
+		"repo": "night-watch",
+		"title": "Night Watch",
 		"category": "Open Source · SDR",
-		"description": "A public monitor for the 2-metre amateur band (144–146 MHz) with a waterfall, band activity and SSTV detection. RTL-SDR on a Raspberry Pi, and a sibling to Night Watch.",
-		"tags": ["TypeScript", "SDR", "Raspberry Pi"],
-		"image": "two-meter-watch",
-		"imageAlt": "Two Meter Watch dashboard showing a 2-metre band waterfall and recent activity",
+		"description": "A satellite ground station app for METEOR-M LRPT and ISS SSTV reception, with live pass tracking, an FFT waterfall, and automatic scheduling. Docker-ready for Raspberry Pi 4/5.",
+		"tags": [
+			"TypeScript",
+			"SDR",
+			"Raspberry Pi"
+		],
+		"image": "night-watch",
+		"imageAlt": "Night Watch satellite ground station dashboard showing live tracking and an FFT waterfall",
 		"screenshot": null
 	},
 	{
@@ -46,19 +199,16 @@
 		"title": "Arduino Temperature Control Library",
 		"category": "Open Source",
 		"description": "The de-facto Arduino/ESP32 library for Maxim/Dallas 1-Wire temperature sensors (DS18B20 and family). Widely used across the embedded hobbyist and IoT ecosystem.",
-		"tags": ["C++", "Embedded", "1-Wire"],
+		"tags": [
+			"C++",
+			"Embedded",
+			"1-Wire"
+		],
 		"image": "arduino-dashboard",
 		"imageAlt": "Live sensor data dashboard showing a temperature graph over time",
-		"screenshot": { "sketchUrl": "https://raw.githubusercontent.com/milesburton/Arduino-Temperature-Control-Library/HEAD/examples/ESP-WebServer/ESP-WebServer.ino", "waitMs": 1500 }
-	},
-	{
-		"repo": "teslacam",
-		"title": "TeslaCam",
-		"category": "Open Source",
-		"description": "Automates backup, cloud storage, and remote access for Tesla dash-cam footage using a Raspberry Pi Zero W.",
-		"tags": ["JavaScript", "Raspberry Pi", "Automation"],
-		"image": "teslacam",
-		"imageAlt": "Tesla center console showing dash-cam footage on screen with a laptop running the TeslaCam software",
-		"screenshot": null
+		"screenshot": {
+			"sketchUrl": "https://raw.githubusercontent.com/milesburton/Arduino-Temperature-Control-Library/HEAD/examples/ESP-WebServer/ESP-WebServer.ino",
+			"waitMs": 1500
+		}
 	}
 ]

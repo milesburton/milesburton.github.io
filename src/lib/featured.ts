@@ -10,13 +10,16 @@ export interface FeaturedProject {
 	description: string;
 	tags: string[];
 	liveHref?: string;
+	/** Community Discord invite, shown beside the live site link. Use a never-expiring invite. */
+	discordHref?: string;
 	image: string;
 	imageAlt: string;
 	screenshot: { url?: string; sketchUrl?: string; waitMs?: number; clickText?: string } | null;
 }
 
 export interface FeaturedTile extends FeaturedProject {
-	href: string;
+	/** The public GitHub repo, or null when the repo is private (the tile then links to the live site). */
+	githubHref: string | null;
 	kicker: string;
 	/** Public URL of the screenshot, or null when none exists yet (render the placeholder). */
 	imageSrc: string | null;
@@ -51,7 +54,8 @@ export async function loadFeaturedTiles(): Promise<FeaturedTile[]> {
 		const stars = repo ? starLabel(repo.stargazers_count) : null;
 		return {
 			...project,
-			href: repo?.html_url ?? `https://github.com/milesburton/${project.repo}`,
+			// Only public repos are returned, so a private one gets no link rather than a GitHub 404.
+			githubHref: repo?.html_url ?? null,
 			kicker: stars ? `${project.category} · ${stars}` : project.category,
 			imageSrc: projectImageFor(project.image),
 		};

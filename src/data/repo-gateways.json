@@ -1,4 +1,7 @@
 {
+	"aid-airlift": [
+		"software"
+	],
 	"Android-Configuration-Manager": [
 		"software"
 	],
@@ -12,10 +15,16 @@
 	"Arduino-Temperature-Control-Library": [
 		"embedded"
 	],
+	"ashen-convoy": [
+		"software"
+	],
 	"astro-blog": [
 		"software"
 	],
 	"autonomy-crawler": [
+		"software"
+	],
+	"bexley-watchdog": [
 		"software"
 	],
 	"bitbucket-repositories-to-paths": [
@@ -24,7 +33,16 @@
 	"blagger": [
 		"software"
 	],
+	"buggy-racer-2027": [
+		"software"
+	],
+	"canopy-raid": [
+		"software"
+	],
 	"canvas-kata": [
+		"software"
+	],
+	"checkout-simulator": [
 		"software"
 	],
 	"chef-hosts": [
@@ -54,8 +72,14 @@
 		"software",
 		"homelab"
 	],
+	"drone-emulator": [
+		"software"
+	],
 	"easypal-toolkit": [
 		"radio",
+		"software"
+	],
+	"esheep": [
 		"software"
 	],
 	"esp-oled-screensaver": [
@@ -89,6 +113,10 @@
 	],
 	"hackedio-bindays": [
 		"software"
+	],
+	"hexus-archive": [
+		"software",
+		"homelab"
 	],
 	"HT1632": [
 		"embedded"
@@ -132,6 +160,10 @@
 		"radio",
 		"homelab"
 	],
+	"nightwatch-cubesat": [
+		"radio",
+		"embedded"
+	],
 	"nightwatch-dx": [
 		"radio",
 		"homelab"
@@ -141,6 +173,9 @@
 	],
 	"OpenWebSDR": [
 		"radio"
+	],
+	"pebblefolk": [
+		"software"
 	],
 	"phonegap-example": [
 		"software"
@@ -179,6 +214,10 @@
 		"energy",
 		"homelab"
 	],
+	"solar-layout-demo": [
+		"energy",
+		"software"
+	],
 	"solax-hybrid-inverter-parser": [
 		"energy",
 		"homelab"
@@ -216,6 +255,9 @@
 	"vbulletin-forum-scraper": [
 		"software",
 		"homelab"
+	],
+	"veta-bootstrap": [
+		"software"
 	],
 	"veta-trading-platform": [
 		"software"

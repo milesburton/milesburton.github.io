@@ -33,6 +33,9 @@ for (const { name, path } of TEMPLATES) {
 			// scrolling the full page height first, otherwise long pages with
 			// many lazy images (e.g. /projects/) can capture broken-image icons.
 			await page.evaluate(async () => {
+				// Scrolling alone can skip lazy images on long pages (the browser drops
+				// requests for images scrolled past quickly), so load them all eagerly.
+				for (const img of Array.from(document.images)) img.loading = 'eager';
 				const height = document.documentElement.scrollHeight;
 				for (let y = 0; y < height; y += window.innerHeight) {
 					window.scrollTo(0, y);
