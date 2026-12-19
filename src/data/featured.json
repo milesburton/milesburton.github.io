@@ -29,6 +29,7 @@
 		],
 		"liveHref": "https://mirelight.milesburton.com/",
 		"discordHref": "https://discord.gg/Jg4Y8GEZuX",
+		"watchHref": "/live/",
 		"image": "mirelight",
 		"imageAlt": "Mirelight's landing page in the browser",
 		"screenshot": {

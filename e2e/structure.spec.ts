@@ -6,6 +6,7 @@ import { test, expect, type Page } from '@playwright/test';
 const PAGES = [
 	{ name: 'home', path: '/' },
 	{ name: 'now', path: '/now/' },
+	{ name: 'live', path: '/live/' },
 	{ name: 'projects', path: '/projects/' },
 	{ name: 'blog-index', path: '/blog/' },
 	{ name: 'blog-post', path: '/blog/a-little-java-8-revision/' },
@@ -16,6 +17,14 @@ const PAGES = [
 	{ name: 'contact', path: '/contact/' },
 	{ name: 'topic-gateway', path: '/topics/radio/' },
 ];
+
+// The /live/ page frames Mirelight, which only lets milesburton.com frame it. Tests run on
+// localhost, so serve a stand-in instead of depending on (and being refused by) the live server.
+test.beforeEach(async ({ page }) => {
+	await page.route('https://mirelight.milesburton.com/**', (route) =>
+		route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Mirelight live</title>' }),
+	);
+});
 
 function collectConsoleErrors(page: Page): string[] {
 	const errors: string[] = [];

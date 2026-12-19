@@ -155,6 +155,11 @@ const more = [
 									Live site &rarr;
 								</a>
 							)}
+							{project.watchHref && (
+								<a href={project.watchHref} class="featured-live-link">
+									Watch live &rarr;
+								</a>
+							)}
 							{project.discordHref && (
 								<a href={project.discordHref} target="_blank" rel="noreferrer" class="featured-discord-link">
 									Discord &rarr;
