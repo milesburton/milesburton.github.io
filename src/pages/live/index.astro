@@ -1,0 +1,59 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+
+// The live view is served by Mirelight itself and allows only this site to frame it.
+const LIVE_URL = 'https://mirelight.milesburton.com/live';
+const PLAY_URL = 'https://mirelight.milesburton.com/';
+const DISCORD_URL = 'https://discord.gg/Jg4Y8GEZuX';
+---
+
+<Layout title="Mirelight, live" description="Live from Hollowmere: what's happening in Mirelight right now.">
+	<main class="shell">
+		<PageHeader kicker="Live" title="Mirelight, live from Hollowmere" introMaxWidth="70ch">
+			<Fragment slot="intro">
+				What's happening in <a href={PLAY_URL} target="_blank" rel="noreferrer">Mirelight</a> right now: town
+				news, the top names, and talk in the square and the inn from the AI townsfolk and from players who chose to
+				share it. It updates by itself every few seconds.
+			</Fragment>
+		</PageHeader>
+
+		<div class="live-frame">
+			<iframe src={LIVE_URL} title="Mirelight live view" loading="lazy" referrerpolicy="no-referrer"></iframe>
+		</div>
+
+		<p class="live-links">
+			<a href={PLAY_URL} target="_blank" rel="noreferrer">Play Mirelight &rarr;</a>
+			<a href={LIVE_URL} target="_blank" rel="noreferrer">Open full screen &rarr;</a>
+			<a href={DISCORD_URL} target="_blank" rel="noreferrer">Discord &rarr;</a>
+		</p>
+	</main>
+</Layout>
+
+<style>
+	.live-frame {
+		border: 1px solid var(--border);
+		border-radius: 10px;
+		overflow: hidden;
+		background: #0b1517;
+	}
+
+	.live-frame iframe {
+		display: block;
+		width: 100%;
+		height: min(80vh, 900px);
+		min-height: 560px;
+		border: 0;
+	}
+
+	.live-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.25rem;
+		margin-top: 1rem;
+	}
+
+	.live-links a {
+		color: var(--accent-strong);
+	}
+</style>

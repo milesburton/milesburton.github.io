@@ -6,6 +6,7 @@ import { test, expect, type Page } from '@playwright/test';
 const PAGES = [
 	{ name: 'home', path: '/' },
 	{ name: 'now', path: '/now/' },
+	{ name: 'live', path: '/live/' },
 	{ name: 'projects', path: '/projects/' },
 	{ name: 'blog-index', path: '/blog/' },
 	{ name: 'blog-post', path: '/blog/a-little-java-8-revision/' },

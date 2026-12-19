@@ -12,6 +12,8 @@ export interface FeaturedProject {
 	liveHref?: string;
 	/** Community Discord invite, shown beside the live site link. Use a never-expiring invite. */
 	discordHref?: string;
+	/** A page on this site that watches the project live (e.g. /live/ for Mirelight). */
+	watchHref?: string;
 	image: string;
 	imageAlt: string;
 	screenshot: { url?: string; sketchUrl?: string; waitMs?: number; clickText?: string } | null;
