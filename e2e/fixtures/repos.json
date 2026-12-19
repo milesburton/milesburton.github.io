@@ -1,35 +1,46 @@
 [
   {
-    "archived": false,
+    "archived": true,
     "description": "A curated collection of common interview questions to help you prepare for your next interview.",
     "fork": true,
     "html_url": "https://github.com/milesburton/30-seconds-of-interviews",
     "language": "JavaScript",
     "name": "30-seconds-of-interviews",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:39Z",
+    "pushed_at": "2026-11-27T16:39:12Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
+    "description": "Observer's isometric view of the 1992-93 Somalia relief airlift, built from real data, for adult teaching",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/aid-airlift",
+    "language": "TypeScript",
+    "name": "aid-airlift",
+    "private": false,
+    "pushed_at": "2026-12-10T14:36:51Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": true,
     "description": "A library project which allows preferences to be driven through annotations",
     "fork": false,
     "html_url": "https://github.com/milesburton/Android-Configuration-Manager",
     "language": "Groovy",
     "name": "Android-Configuration-Manager",
     "private": false,
-    "pushed_at": "2026-05-23T04:52:53Z",
+    "pushed_at": "2026-11-27T14:00:23Z",
     "stargazers_count": 6
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "An AngularJS directive that creates a Tree based on a Bootstrap \"nav\" list.",
     "fork": true,
     "html_url": "https://github.com/milesburton/angular-bootstrap-nav-tree",
     "language": "CoffeeScript",
     "name": "angular-bootstrap-nav-tree",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:33Z",
+    "pushed_at": "2026-11-27T16:39:14Z",
     "stargazers_count": 0
   },
   {
@@ -40,8 +51,8 @@
     "language": "TypeScript",
     "name": "aprs-station-map",
     "private": false,
-    "pushed_at": "2026-10-31T18:11:14Z",
-    "stargazers_count": 3
+    "pushed_at": "2026-12-16T23:45:01Z",
+    "stargazers_count": 4
   },
   {
     "archived": false,
@@ -51,18 +62,18 @@
     "language": "C",
     "name": "aptdec",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:57Z",
+    "pushed_at": "2026-11-27T16:39:16Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "First cut of RTTY for the Arduino Microcontroller (requires FSK transmitter)",
     "fork": false,
     "html_url": "https://github.com/milesburton/arduino-frequency-shift-keying-rtty",
     "language": "C++",
     "name": "arduino-frequency-shift-keying-rtty",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:22Z",
+    "pushed_at": "2026-11-27T14:00:26Z",
     "stargazers_count": 3
   },
   {
@@ -73,8 +84,8 @@
     "language": "C++",
     "name": "Arduino-Temperature-Control-Library",
     "private": false,
-    "pushed_at": "2026-04-12T15:32:54Z",
-    "stargazers_count": 1046
+    "pushed_at": "2026-12-12T17:28:45Z",
+    "stargazers_count": 1043
   },
   {
     "archived": false,
@@ -84,29 +95,40 @@
     "language": "Ruby",
     "name": "artifactory",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:08Z",
+    "pushed_at": "2026-11-27T16:39:18Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🔧 WIP project to convert my Blog and Wiki to Astro, levaging Contentable",
+    "description": "Original isometric fleet-battle RTS in lunar orbit: hold the line while the convoy's jump drives spool. three.js, NASA imagery, CC0 textures.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/ashen-convoy",
+    "language": "TypeScript",
+    "name": "ashen-convoy",
+    "private": false,
+    "pushed_at": "2026-12-15T14:06:46Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": true,
+    "description": "\ud83d\udd27 WIP project to convert my Blog and Wiki to Astro, levaging Contentable",
     "fork": false,
     "html_url": "https://github.com/milesburton/astro-blog",
     "language": "JavaScript",
     "name": "astro-blog",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:33Z",
+    "pushed_at": "2026-11-27T14:00:30Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Quick and dirty console app to crawl through a number of search results in Autonomy",
     "fork": false,
     "html_url": "https://github.com/milesburton/autonomy-crawler",
     "language": "Groovy",
     "name": "autonomy-crawler",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:32Z",
+    "pushed_at": "2026-11-27T14:00:32Z",
     "stargazers_count": 0
   },
   {
@@ -117,45 +139,56 @@
     "language": "Java",
     "name": "belkin-wemo-switch",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:46Z",
+    "pushed_at": "2026-11-27T16:39:20Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "Reviews on roofers, plumbers, and tradesmen in Erith and Bexley — static Astro site, migrated from WordPress.com",
+    "description": "Reviews on roofers, plumbers, and tradesmen in Erith and Bexley \u2014 static Astro site, migrated from WordPress.com",
     "fork": false,
     "html_url": "https://github.com/milesburton/bexley-watchdog",
     "language": "Astro",
     "name": "bexley-watchdog",
     "private": false,
-    "pushed_at": "2026-11-14T02:06:15Z",
+    "pushed_at": "2026-12-17T01:14:58Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/bitbucket-repositories-to-paths",
     "language": "Groovy",
     "name": "bitbucket-repositories-to-paths",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:37Z",
+    "pushed_at": "2026-11-27T14:00:34Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Blagger is a small, grails based, blogging app.",
     "fork": false,
     "html_url": "https://github.com/milesburton/blagger",
     "language": "Groovy",
     "name": "blagger",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:14Z",
+    "pushed_at": "2026-11-27T14:00:36Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🛡️ ⚛️ A simple, scalable, and powerful architecture for building production ready React applications. ",
+    "description": "Original retro arcade off-road racer: pseudo-3D road, flags, jumps and time checkpoints. Mid-80s pixel art, deterministic core.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/buggy-racer-2027",
+    "language": "TypeScript",
+    "name": "buggy-racer-2027",
+    "private": false,
+    "pushed_at": "2026-12-14T17:10:29Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
+    "description": "\ud83d\udee1\ufe0f \u269b\ufe0f A simple, scalable, and powerful architecture for building production ready React applications. ",
     "fork": true,
     "html_url": "https://github.com/milesburton/bulletproof-react",
     "language": null,
@@ -166,13 +199,24 @@
   },
   {
     "archived": false,
+    "description": "An original jungle helicopter strike game for the browser",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/canopy-raid",
+    "language": "TypeScript",
+    "name": "canopy-raid",
+    "private": false,
+    "pushed_at": "2026-12-10T14:36:53Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": true,
     "description": "TDD kata",
     "fork": false,
     "html_url": "https://github.com/milesburton/canvas-kata",
     "language": "Scala",
     "name": "canvas-kata",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:06Z",
+    "pushed_at": "2026-11-27T14:00:38Z",
     "stargazers_count": 0
   },
   {
@@ -183,18 +227,29 @@
     "language": "C++",
     "name": "Carberp",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:11Z",
+    "pushed_at": "2026-11-27T16:39:22Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
+    "description": "Vibe coded supermarket simulator demonstrating the impact of self service checkouts on customer experience",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/checkout-simulator",
+    "language": "TypeScript",
+    "name": "checkout-simulator",
+    "private": false,
+    "pushed_at": "2026-12-10T19:22:49Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": true,
     "description": "Cookbook for filling in the /etc/hosts file",
     "fork": false,
     "html_url": "https://github.com/milesburton/chef-hosts",
     "language": "Ruby",
     "name": "chef-hosts",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:54Z",
+    "pushed_at": "2026-11-27T14:00:40Z",
     "stargazers_count": 0
   },
   {
@@ -205,40 +260,40 @@
     "language": "Ruby",
     "name": "chef-oracle-xe",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:00Z",
+    "pushed_at": "2026-11-27T16:39:24Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/CityMap-Kata",
     "language": "Groovy",
     "name": "CityMap-Kata",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:27Z",
+    "pushed_at": "2026-11-27T14:00:42Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🌐 A lightweight Bun-powered script to auto-update Cloudflare DNS records when your IP changes. Supports Docker & automatic record retrieval.",
+    "description": "\ud83c\udf10 A lightweight Bun-powered script to auto-update Cloudflare DNS records when your IP changes. Supports Docker & automatic record retrieval.",
     "fork": false,
     "html_url": "https://github.com/milesburton/cloudflare-dns-updater",
     "language": "TypeScript",
     "name": "cloudflare-dns-updater",
     "private": false,
-    "pushed_at": "2026-06-05T18:06:59Z",
+    "pushed_at": "2026-11-27T14:00:44Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Next.js template for CodeSandbox Projects ",
     "fork": false,
     "html_url": "https://github.com/milesburton/codesandbox-template-next.js",
     "language": "TypeScript",
     "name": "codesandbox-template-next.js",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:44Z",
+    "pushed_at": "2026-11-27T13:59:55Z",
     "stargazers_count": 0
   },
   {
@@ -249,40 +304,40 @@
     "language": null,
     "name": "collab-stack",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:29Z",
+    "pushed_at": "2026-11-27T14:00:47Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Simple jar to process command line arguments",
     "fork": false,
     "html_url": "https://github.com/milesburton/console-argument-processor",
     "language": "Groovy",
     "name": "console-argument-processor",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:35Z",
+    "pushed_at": "2026-11-27T14:00:49Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/console-boilerplate",
     "language": "Groovy",
     "name": "console-boilerplate",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:51Z",
+    "pushed_at": "2026-11-27T14:00:51Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "CyberLink for Java is a development package for UPnP™ developers. CyberLink controls these protocols automatically, and supports to create your devices and control points quickly.",
+    "description": "CyberLink for Java is a development package for UPnP\u2122 developers. CyberLink controls these protocols automatically, and supports to create your devices and control points quickly.",
     "fork": true,
     "html_url": "https://github.com/milesburton/CyberLink4Java",
     "language": "Java",
     "name": "CyberLink4Java",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:27Z",
+    "pushed_at": "2026-11-27T16:39:26Z",
     "stargazers_count": 1
   },
   {
@@ -293,7 +348,7 @@
     "language": "Shell",
     "name": "devcontainer-template",
     "private": false,
-    "pushed_at": "2026-05-28T17:14:41Z",
+    "pushed_at": "2026-12-14T03:01:05Z",
     "stargazers_count": 0
   },
   {
@@ -304,7 +359,7 @@
     "language": "Shell",
     "name": "dotfiles",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:52Z",
+    "pushed_at": "2026-11-27T16:39:29Z",
     "stargazers_count": 0
   },
   {
@@ -315,7 +370,7 @@
     "language": "TypeScript",
     "name": "drone-emulator",
     "private": false,
-    "pushed_at": "2026-11-08T18:51:28Z",
+    "pushed_at": "2026-12-17T02:55:08Z",
     "stargazers_count": 0
   },
   {
@@ -326,18 +381,18 @@
     "language": "TypeScript",
     "name": "easypal-toolkit",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:25Z",
-    "stargazers_count": 0
+    "pushed_at": "2026-12-07T11:48:25Z",
+    "stargazers_count": 1
   },
   {
     "archived": false,
-    "description": "A desktop sheep you can grab and toss. Electron + TypeScript, functional tested core, and a browser demo.",
+    "description": "A little AI nonsense from the 90's where desktop sheep you can grab and toss. Electron + TypeScript, functional tested core, and a browser demo.",
     "fork": false,
     "html_url": "https://github.com/milesburton/esheep",
     "language": "TypeScript",
     "name": "esheep",
     "private": false,
-    "pushed_at": "2026-11-20T17:28:17Z",
+    "pushed_at": "2026-12-04T16:53:49Z",
     "stargazers_count": 0
   },
   {
@@ -348,7 +403,7 @@
     "language": "C++",
     "name": "esp-oled-screensaver",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:13Z",
+    "pushed_at": "2026-12-07T10:56:46Z",
     "stargazers_count": 0
   },
   {
@@ -359,11 +414,11 @@
     "language": "TypeScript",
     "name": "Exploring-warnings",
     "private": false,
-    "pushed_at": "2026-07-02T17:12:29Z",
+    "pushed_at": "2026-12-14T03:10:20Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Fast, testable, Scala services built on Twitter-Server and Finagle",
     "fork": true,
     "html_url": "https://github.com/milesburton/finatra",
@@ -381,7 +436,7 @@
     "language": null,
     "name": "free-programming-books",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:52Z",
+    "pushed_at": "2026-11-27T16:39:31Z",
     "stargazers_count": 2
   },
   {
@@ -392,7 +447,7 @@
     "language": "Jupyter Notebook",
     "name": "FuzzyAI",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:21Z",
+    "pushed_at": "2026-11-27T16:39:33Z",
     "stargazers_count": 0
   },
   {
@@ -403,18 +458,18 @@
     "language": "TypeScript",
     "name": "gaussian-blur-tool",
     "private": false,
-    "pushed_at": "2026-06-29T10:09:43Z",
+    "pushed_at": "2026-12-14T03:10:57Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "📊🔥 A React-based GitHub-style heatmap visualisation of git commit history, built with TypeScript, Vite, and TailwindCSS for an interactive and responsive experience. 🚀🎨",
+    "description": "\ud83d\udcca\ud83d\udd25 A React-based GitHub-style heatmap visualisation of git commit history, built with TypeScript, Vite, and TailwindCSS for an interactive and responsive experience. \ud83d\ude80\ud83c\udfa8",
     "fork": false,
     "html_url": "https://github.com/milesburton/git-commit-viz",
     "language": "TypeScript",
     "name": "git-commit-viz",
     "private": false,
-    "pushed_at": "2026-09-06T09:19:19Z",
+    "pushed_at": "2026-12-14T09:04:09Z",
     "stargazers_count": 0
   },
   {
@@ -425,18 +480,18 @@
     "language": "Java",
     "name": "grails-core",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:43Z",
+    "pushed_at": "2026-11-27T16:39:35Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Testing Jasmine, JS-Test-Driver",
     "fork": false,
     "html_url": "https://github.com/milesburton/Grails-Jasmine-Spike",
     "language": "JavaScript",
     "name": "Grails-Jasmine-Spike",
     "private": false,
-    "pushed_at": "2026-04-12T15:37:10Z",
+    "pushed_at": "2026-11-27T14:01:15Z",
     "stargazers_count": 1
   },
   {
@@ -447,7 +502,7 @@
     "language": "Groovy",
     "name": "grails-joda-time",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:40Z",
+    "pushed_at": "2026-11-27T16:39:38Z",
     "stargazers_count": 0
   },
   {
@@ -458,7 +513,7 @@
     "language": "Groovy",
     "name": "grails-lesscss-resources",
     "private": false,
-    "pushed_at": "2026-04-12T15:37:07Z",
+    "pushed_at": "2026-11-27T16:39:40Z",
     "stargazers_count": 1
   },
   {
@@ -469,29 +524,29 @@
     "language": "Groovy",
     "name": "grails-twitter-tdd-example",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:46Z",
+    "pushed_at": "2026-11-27T14:01:18Z",
     "stargazers_count": 4
   },
   {
     "archived": false,
-    "description": "🔧WIP 📊 Prepare a simple GraphQL template featuring code generation and a mock front end and server",
+    "description": "\ud83d\udd27WIP \ud83d\udcca Prepare a simple GraphQL template featuring code generation and a mock front end and server",
     "fork": false,
     "html_url": "https://github.com/milesburton/graphql-template",
     "language": "TypeScript",
     "name": "graphql-template",
     "private": false,
-    "pushed_at": "2026-09-12T09:08:32Z",
+    "pushed_at": "2026-12-14T09:08:23Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/groovy-spring-hibernate-example",
     "language": "Groovy",
     "name": "groovy-spring-hibernate-example",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:59Z",
+    "pushed_at": "2026-11-27T14:01:22Z",
     "stargazers_count": 1
   },
   {
@@ -502,29 +557,29 @@
     "language": "JavaScript",
     "name": "groovywebconsole",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:19Z",
+    "pushed_at": "2026-11-27T16:39:42Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🔧 WIP 🚀 gRPC ToDo App – A fun microservices ToDo app built with gRPC, TypeScript & VS Code Dev Container magic! 🪄✨",
+    "description": "\ud83d\udd27 WIP \ud83d\ude80 gRPC ToDo App \u2013 A fun microservices ToDo app built with gRPC, TypeScript & VS Code Dev Container magic! \ud83e\ude84\u2728",
     "fork": false,
     "html_url": "https://github.com/milesburton/grpc-todo-app",
     "language": "TypeScript",
     "name": "grpc-todo-app",
     "private": false,
-    "pushed_at": "2026-07-27T21:08:18Z",
+    "pushed_at": "2026-12-14T09:04:13Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "David & Miles hack Southwalk council",
     "fork": false,
     "html_url": "https://github.com/milesburton/hackedio-bindays",
     "language": "Groovy",
     "name": "hackedio-bindays",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:02Z",
+    "pushed_at": "2026-11-27T14:01:26Z",
     "stargazers_count": 0
   },
   {
@@ -535,7 +590,18 @@
     "language": "C",
     "name": "hadie",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:43Z",
+    "pushed_at": "2026-11-27T16:39:45Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
+    "description": "Hexus Archive @ MilesBurton.com: a forum for former Hexus.net members, with threads recovered from the Wayback Machine",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/hexus-archive",
+    "language": "TypeScript",
+    "name": "hexus-archive",
+    "private": false,
+    "pushed_at": "2026-12-19T12:10:24Z",
     "stargazers_count": 0
   },
   {
@@ -546,7 +612,7 @@
     "language": "JavaScript",
     "name": "highcharts-serverside-export",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:17Z",
+    "pushed_at": "2026-11-27T16:39:47Z",
     "stargazers_count": 0
   },
   {
@@ -557,7 +623,7 @@
     "language": "C++",
     "name": "HT1632",
     "private": false,
-    "pushed_at": "2026-04-12T15:32:57Z",
+    "pushed_at": "2026-11-27T14:01:32Z",
     "stargazers_count": 8
   },
   {
@@ -568,51 +634,51 @@
     "language": "Groovy",
     "name": "http-imposter",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:05Z",
+    "pushed_at": "2026-11-27T16:39:54Z",
     "stargazers_count": 1
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Example for the HTTP-Imposter in Grails 2.0.x",
     "fork": false,
     "html_url": "https://github.com/milesburton/http-imposter-example",
     "language": "Groovy",
     "name": "http-imposter-example",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:57Z",
+    "pushed_at": "2026-11-27T14:01:34Z",
     "stargazers_count": 3
   },
   {
     "archived": false,
-    "description": "📜✅ Building a user driven end to end example which abstracts away the framework and execution engine",
+    "description": "\ud83d\udcdc\u2705 Building a user driven end to end example which abstracts away the framework and execution engine",
     "fork": false,
     "html_url": "https://github.com/milesburton/intent-driven-e2e",
     "language": "TypeScript",
     "name": "intent-driven-e2e",
     "private": false,
-    "pushed_at": "2026-06-30T03:29:20Z",
+    "pushed_at": "2026-12-14T03:15:24Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🌈 Micropython code examples for Interstate75 RGB Matrix displays on Raspberry Pi Pico 🚦✨",
+    "description": "\ud83c\udf08 Micropython code examples for Interstate75 RGB Matrix displays on Raspberry Pi Pico \ud83d\udea6\u2728",
     "fork": false,
     "html_url": "https://github.com/milesburton/interstate75",
     "language": "Python",
     "name": "interstate75",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:38Z",
+    "pushed_at": "2026-11-27T14:01:38Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/jasmine-tdd-example",
     "language": "JavaScript",
     "name": "jasmine-tdd-example",
     "private": false,
-    "pushed_at": "2026-04-12T15:37:04Z",
+    "pushed_at": "2026-11-27T14:01:42Z",
     "stargazers_count": 1
   },
   {
@@ -623,40 +689,40 @@
     "language": "Java",
     "name": "Java-Chronicle",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:55Z",
+    "pushed_at": "2026-11-27T16:39:56Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "JavaScript Style Guide",
     "fork": true,
     "html_url": "https://github.com/milesburton/javascript",
     "language": "JavaScript",
     "name": "javascript",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:19Z",
+    "pushed_at": "2026-11-27T16:39:58Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Simple tool to query a remote JCR repository using xpath",
     "fork": false,
     "html_url": "https://github.com/milesburton/jcr-query-tool",
     "language": "Groovy",
     "name": "jcr-query-tool",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:22Z",
+    "pushed_at": "2026-11-27T14:01:44Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "A build radiator plugin for Jenkins",
     "fork": true,
     "html_url": "https://github.com/milesburton/jenkins-ci-radiator",
     "language": "JavaScript",
     "name": "jenkins-ci-radiator",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:36Z",
+    "pushed_at": "2026-11-27T16:40:01Z",
     "stargazers_count": 1
   },
   {
@@ -667,51 +733,40 @@
     "language": "Shell",
     "name": "jenkins-ci.org-docker",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:30Z",
+    "pushed_at": "2026-11-27T16:40:03Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
-    "description": "WIP toy project: jet ski game: procedural waves, buoyancy and planing, deterministic physics",
-    "fork": false,
-    "html_url": "https://github.com/milesburton/jet-ski",
-    "language": "TypeScript",
-    "name": "jet-ski",
-    "private": false,
-    "pushed_at": "2026-11-16T02:27:30Z",
-    "stargazers_count": 0
-  },
-  {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/jobgeneration",
     "language": "Shell",
     "name": "jobgeneration",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:27Z",
+    "pushed_at": "2026-11-27T14:01:46Z",
     "stargazers_count": 1
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Quick spike tool to merge a number of JSON files into a JSON array up to a number of bytes",
     "fork": false,
     "html_url": "https://github.com/milesburton/json-merger",
     "language": "Groovy",
     "name": "json-merger",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:30Z",
+    "pushed_at": "2026-11-27T14:01:48Z",
     "stargazers_count": 2
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Misc, exercises/examples ",
     "fork": false,
     "html_url": "https://github.com/milesburton/kata",
     "language": "Groovy",
     "name": "kata",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:49Z",
+    "pushed_at": "2026-11-27T14:01:51Z",
     "stargazers_count": 1
   },
   {
@@ -744,7 +799,7 @@
     "language": null,
     "name": "milesburton",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:47Z",
+    "pushed_at": "2026-11-27T14:02:00Z",
     "stargazers_count": 0
   },
   {
@@ -755,7 +810,7 @@
     "language": "Astro",
     "name": "milesburton.github.io",
     "private": false,
-    "pushed_at": "2026-11-03T13:48:23Z",
+    "pushed_at": "2026-12-14T09:02:55Z",
     "stargazers_count": 0
   },
   {
@@ -766,7 +821,7 @@
     "language": "TypeScript",
     "name": "mock-weather-api",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:02Z",
+    "pushed_at": "2026-12-06T10:55:52Z",
     "stargazers_count": 0
   },
   {
@@ -777,18 +832,18 @@
     "language": null,
     "name": "MyEnergi-App-Api",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:00Z",
+    "pushed_at": "2026-11-27T16:40:05Z",
     "stargazers_count": 3
   },
   {
     "archived": false,
-    "description": "📰 Analyse political bias in news articles in real-time! Using AI (🤖 Ollama & TensorFlow), this tool processes RSS feeds and rates articles as Left, Right, or Centre leaning, with beautiful visual reporting 📊. Built for speed and reliability 🚀",
+    "description": "\ud83d\udcf0 Analyse political bias in news articles in real-time! Using AI (\ud83e\udd16 Ollama & TensorFlow), this tool processes RSS feeds and rates articles as Left, Right, or Centre leaning, with beautiful visual reporting \ud83d\udcca. Built for speed and reliability \ud83d\ude80",
     "fork": false,
     "html_url": "https://github.com/milesburton/news-sentiment-reader",
     "language": "TypeScript",
     "name": "news-sentiment-reader",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:13Z",
+    "pushed_at": "2026-12-07T10:52:16Z",
     "stargazers_count": 0
   },
   {
@@ -799,7 +854,7 @@
     "language": "TypeScript",
     "name": "night-watch",
     "private": false,
-    "pushed_at": "2026-10-31T13:20:25Z",
+    "pushed_at": "2026-12-16T23:24:07Z",
     "stargazers_count": 0
   },
   {
@@ -810,7 +865,7 @@
     "language": "TypeScript",
     "name": "nightwatch-cubesat",
     "private": false,
-    "pushed_at": "2026-11-02T19:26:22Z",
+    "pushed_at": "2026-12-17T02:47:35Z",
     "stargazers_count": 0
   },
   {
@@ -821,18 +876,29 @@
     "language": "Python",
     "name": "nightwatch-dx",
     "private": false,
-    "pushed_at": "2026-07-31T21:06:02Z",
+    "pushed_at": "2026-12-14T03:14:51Z",
     "stargazers_count": 1
   },
   {
-    "archived": false,
-    "description": "📱 NZBAir - Legacy Android App for NewsNab Integration [ARCHIVED] 🔍 An Android app from the early days of development that integrated NewsNab endpoints with SABnzbd servers. Originally a paid app, now open-sourced as a historical artifact showcasing creative solutions to early Android platform limitations.",
+    "archived": true,
+    "description": "\ud83d\udcf1 NZBAir - Legacy Android App for NewsNab Integration [ARCHIVED] \ud83d\udd0d An Android app from the early days of development that integrated NewsNab endpoints with SABnzbd servers. Originally a paid app, now open-sourced as a historical artifact showcasing creative solutions to early Android platform limitations.",
     "fork": false,
     "html_url": "https://github.com/milesburton/nzbair",
     "language": "Java",
     "name": "nzbair",
     "private": false,
-    "pushed_at": "2026-09-17T10:49:33Z",
+    "pushed_at": "2026-11-27T14:02:10Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
+    "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+    "fork": true,
+    "html_url": "https://github.com/milesburton/open-suite",
+    "language": null,
+    "name": "open-suite",
+    "private": false,
+    "pushed_at": "2026-12-06T05:05:22Z",
     "stargazers_count": 0
   },
   {
@@ -843,18 +909,18 @@
     "language": "JavaScript",
     "name": "openwebrx",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:14Z",
+    "pushed_at": "2026-11-27T16:40:07Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Multi-user SDR platform for the 2m amateur band",
     "fork": false,
     "html_url": "https://github.com/milesburton/OpenWebSDR",
     "language": "TypeScript",
     "name": "OpenWebSDR",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:11Z",
+    "pushed_at": "2026-12-06T10:54:22Z",
     "stargazers_count": 1
   },
   {
@@ -865,18 +931,29 @@
     "language": "TypeScript",
     "name": "openwokwi",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:16Z",
+    "pushed_at": "2026-11-27T16:40:09Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
+    "description": "Browser puzzle game: guide the pebblefolk home by handing out jobs. Original game, deterministic per-pixel terrain.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/pebblefolk",
+    "language": "TypeScript",
+    "name": "pebblefolk",
+    "private": false,
+    "pushed_at": "2026-12-14T09:03:23Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/phonegap-example",
     "language": null,
     "name": "phonegap-example",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:35Z",
+    "pushed_at": "2026-11-27T14:02:13Z",
     "stargazers_count": 0
   },
   {
@@ -887,18 +964,18 @@
     "language": "Python",
     "name": "piwrgb",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:55Z",
+    "pushed_at": "2026-11-27T14:02:16Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
-    "description": "🎮 Playground Repository – A sandbox to experiment with new tech, test out ideas, and level up your coding skills! 🚀",
+    "archived": true,
+    "description": "\ud83c\udfae Playground Repository \u2013 A sandbox to experiment with new tech, test out ideas, and level up your coding skills! \ud83d\ude80",
     "fork": false,
     "html_url": "https://github.com/milesburton/playground",
     "language": "TypeScript",
     "name": "playground",
     "private": false,
-    "pushed_at": "2026-04-12T15:32:15Z",
+    "pushed_at": "2026-11-27T14:02:17Z",
     "stargazers_count": 0
   },
   {
@@ -909,7 +986,7 @@
     "language": "JavaScript",
     "name": "png-stego-toolkit",
     "private": false,
-    "pushed_at": "2026-09-10T04:50:04Z",
+    "pushed_at": "2026-12-14T03:11:43Z",
     "stargazers_count": 0
   },
   {
@@ -920,29 +997,29 @@
     "language": "JavaScript",
     "name": "quartz-monitor",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:38Z",
+    "pushed_at": "2026-11-27T16:40:12Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "ReactJS coding test using streams",
     "fork": false,
     "html_url": "https://github.com/milesburton/react-coding-test",
     "language": "JavaScript",
     "name": "react-coding-test",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:08Z",
+    "pushed_at": "2026-11-27T14:02:26Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "React Interview Questions 📙 📚 📖 🔎 ✒️",
+    "description": "React Interview Questions \ud83d\udcd9 \ud83d\udcda \ud83d\udcd6 \ud83d\udd0e \u2712\ufe0f",
     "fork": true,
     "html_url": "https://github.com/milesburton/react-interview",
     "language": null,
     "name": "react-interview",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:03Z",
+    "pushed_at": "2026-11-27T16:40:14Z",
     "stargazers_count": 0
   },
   {
@@ -953,51 +1030,51 @@
     "language": "TypeScript",
     "name": "reddit-ai-filter",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:19Z",
+    "pushed_at": "2026-12-07T10:56:05Z",
     "stargazers_count": 1
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Start building complex react-redux apps today, with this minimalist easy to understand starter kit (boilerplate)",
     "fork": true,
     "html_url": "https://github.com/milesburton/redux-minimal",
     "language": "JavaScript",
     "name": "redux-minimal",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:17Z",
+    "pushed_at": "2026-11-27T16:40:16Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Simple groovy rest client written by members of the popcorn team",
     "fork": false,
     "html_url": "https://github.com/milesburton/RestClient",
     "language": "Groovy",
     "name": "RestClient",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:46Z",
+    "pushed_at": "2026-11-27T14:02:29Z",
     "stargazers_count": 4
   },
   {
     "archived": false,
-    "description": "🎧 Deno + TensorFlow.js audio detector for RTSP streams. Detects barks 🐕 and other sounds using ML 🤖",
+    "description": "\ud83c\udfa7 Deno + TensorFlow.js audio detector for RTSP streams. Detects barks \ud83d\udc15 and other sounds using ML \ud83e\udd16",
     "fork": false,
     "html_url": "https://github.com/milesburton/RTSP-audio-analyser",
     "language": "TypeScript",
     "name": "RTSP-audio-analyser",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:10Z",
+    "pushed_at": "2026-11-27T14:02:31Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🎥🚗 An experimental RTSP-based licence plate reader with real-time vehicle & person detection, OCR, and tracking using TypeScript, TensorFlow.js, and FFmpeg. 🔍📸🚀",
+    "description": "\ud83c\udfa5\ud83d\ude97 An experimental RTSP-based licence plate reader with real-time vehicle & person detection, OCR, and tracking using TypeScript, TensorFlow.js, and FFmpeg. \ud83d\udd0d\ud83d\udcf8\ud83d\ude80",
     "fork": false,
     "html_url": "https://github.com/milesburton/rtsp-licence-plate-reader",
     "language": "TypeScript",
     "name": "rtsp-licence-plate-reader",
     "private": false,
-    "pushed_at": "2026-06-21T11:24:12Z",
+    "pushed_at": "2026-12-19T08:11:38Z",
     "stargazers_count": 1
   },
   {
@@ -1008,7 +1085,7 @@
     "language": "Ruby",
     "name": "sabnzbd",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:48Z",
+    "pushed_at": "2026-11-27T16:40:18Z",
     "stargazers_count": 0
   },
   {
@@ -1019,40 +1096,40 @@
     "language": "HTML",
     "name": "simple-flow-game",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:30Z",
+    "pushed_at": "2026-12-14T03:01:12Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
-    "description": "WIP toy project: downhill ski game: timed gate course, procedural slope, deterministic physics",
-    "fork": false,
-    "html_url": "https://github.com/milesburton/ski-run",
-    "language": "TypeScript",
-    "name": "ski-run",
-    "private": false,
-    "pushed_at": "2026-11-16T02:27:34Z",
-    "stargazers_count": 0
-  },
-  {
-    "archived": false,
+    "archived": true,
     "description": "A Scala Akka application to communicate with the Soladin 600 Solar PV inverter and push it to pvoutput",
     "fork": false,
     "html_url": "https://github.com/milesburton/soladin-600",
     "language": "Scala",
     "name": "soladin-600",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:11Z",
+    "pushed_at": "2026-11-27T14:02:38Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
+    "description": "Three.js solar panel layout visualiser with real-time energy estimation",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/solar-layout-demo",
+    "language": "TypeScript",
+    "name": "solar-layout-demo",
+    "private": false,
+    "pushed_at": "2026-12-16T09:28:50Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": true,
     "description": "Locates and decodes diagnostic messages from Solax Hybrid PV inverter",
     "fork": false,
     "html_url": "https://github.com/milesburton/solax-hybrid-inverter-parser",
     "language": "JavaScript",
     "name": "solax-hybrid-inverter-parser",
     "private": false,
-    "pushed_at": "2026-04-12T15:33:41Z",
+    "pushed_at": "2026-11-27T14:02:40Z",
     "stargazers_count": 1
   },
   {
@@ -1063,7 +1140,7 @@
     "language": "TypeScript",
     "name": "sstv-toolkit",
     "private": false,
-    "pushed_at": "2026-08-05T08:52:55Z",
+    "pushed_at": "2026-12-14T03:11:40Z",
     "stargazers_count": 0
   },
   {
@@ -1074,7 +1151,7 @@
     "language": "Swift",
     "name": "static-distance-app",
     "private": false,
-    "pushed_at": "2026-10-31T11:03:07Z",
+    "pushed_at": "2026-12-19T11:03:07Z",
     "stargazers_count": 0
   },
   {
@@ -1096,7 +1173,7 @@
     "language": "Groovy",
     "name": "stats-web",
     "private": false,
-    "pushed_at": "2026-04-12T08:44:48Z",
+    "pushed_at": "2026-11-27T10:41:16Z",
     "stargazers_count": 0
   },
   {
@@ -1107,8 +1184,8 @@
     "language": "JavaScript",
     "name": "sudoku-trainer",
     "private": false,
-    "pushed_at": "2026-10-29T10:18:01Z",
-    "stargazers_count": 0
+    "pushed_at": "2026-12-14T09:04:22Z",
+    "stargazers_count": 1
   },
   {
     "archived": false,
@@ -1122,14 +1199,14 @@
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/tdd-numbers-to-words",
     "language": "Groovy",
     "name": "tdd-numbers-to-words",
     "private": false,
-    "pushed_at": "2026-04-12T15:36:56Z",
+    "pushed_at": "2026-11-27T14:02:47Z",
     "stargazers_count": 2
   },
   {
@@ -1151,40 +1228,18 @@
     "language": "JavaScript",
     "name": "teslacam",
     "private": false,
-    "pushed_at": "2026-04-12T15:32:51Z",
+    "pushed_at": "2026-11-27T14:02:49Z",
     "stargazers_count": 105
   },
   {
-    "archived": false,
-    "description": "[WIP]  Trade Trace is intended to be a tool to track and rate trades people both online and via the various social media services to prevent cowboy tradesmen from continuing their work without checks and balances. Prototype vibe coded. ",
-    "fork": false,
-    "html_url": "https://github.com/milesburton/trade-trace",
-    "language": "TypeScript",
-    "name": "trade-trace",
-    "private": false,
-    "pushed_at": "2026-11-03T23:38:32Z",
-    "stargazers_count": 0
-  },
-  {
-    "archived": false,
-    "description": null,
-    "fork": false,
-    "html_url": "https://github.com/milesburton/tradetrace",
-    "language": "TypeScript",
-    "name": "tradetrace",
-    "private": false,
-    "pushed_at": "2026-09-18T17:14:48Z",
-    "stargazers_count": 0
-  },
-  {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/trains-java-tdd",
     "language": "Java",
     "name": "trains-java-tdd",
     "private": false,
-    "pushed_at": "2026-04-12T15:37:02Z",
+    "pushed_at": "2026-11-27T14:02:51Z",
     "stargazers_count": 1
   },
   {
@@ -1200,79 +1255,79 @@
   },
   {
     "archived": false,
-    "description": "⬇️🎬 Twitch VOD downloader with automatic transcript generation (Whisper) and SQLite storage. 🐳 Deno ",
+    "description": "\u2b07\ufe0f\ud83c\udfac Twitch VOD downloader with automatic transcript generation (Whisper) and SQLite storage. \ud83d\udc33 Deno ",
     "fork": false,
     "html_url": "https://github.com/milesburton/twitch-vod-downloader",
     "language": "TypeScript",
     "name": "twitch-vod-downloader",
     "private": false,
-    "pushed_at": "2026-05-02T18:30:41Z",
+    "pushed_at": "2026-12-07T11:48:12Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "Public 2-meter amateur band (144-146MHz) monitor — waterfall, band activity, and SSTV detection (in progress) — sibling project to night-watch. RTL-SDR + Raspberry Pi.",
+    "description": "Public 2-meter amateur band (144-146MHz) monitor \u2014 waterfall, band activity, and SSTV detection (in progress) \u2014 sibling project to night-watch. RTL-SDR + Raspberry Pi.",
     "fork": false,
     "html_url": "https://github.com/milesburton/two-meter-watch",
     "language": "TypeScript",
     "name": "two-meter-watch",
     "private": false,
-    "pushed_at": "2026-11-15T23:53:42Z",
+    "pushed_at": "2026-12-16T21:47:27Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Super-fast/easy runtime validations and serializations through transformation",
     "fork": true,
     "html_url": "https://github.com/milesburton/typia",
     "language": "TypeScript",
     "name": "typia",
     "private": false,
-    "pushed_at": "2026-04-12T15:32:12Z",
+    "pushed_at": "2026-11-27T16:40:23Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "A combination of Spring MVC 3, Groovy, Gradle, Spock & Java",
     "fork": false,
     "html_url": "https://github.com/milesburton/ultimate-bundle-demo",
     "language": "Groovy",
     "name": "ultimate-bundle-demo",
     "private": false,
-    "pushed_at": "2026-04-12T15:37:13Z",
+    "pushed_at": "2026-11-27T14:02:55Z",
     "stargazers_count": 3
   },
   {
     "archived": false,
-    "description": "🔊 Easy-to-use Arduino library for URM37 ultrasonic sensors. Simple distance measurements, multi-version support, and reliable PWM communication.",
+    "description": "\ud83d\udd0a Easy-to-use Arduino library for URM37 ultrasonic sensors. Simple distance measurements, multi-version support, and reliable PWM communication.",
     "fork": true,
     "html_url": "https://github.com/milesburton/URM37",
     "language": "C++",
     "name": "URM37",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:35Z",
+    "pushed_at": "2026-11-27T16:40:25Z",
     "stargazers_count": 7
   },
   {
     "archived": false,
-    "description": "The Vbulletin Forum Scraper is a Bun-powered tool that scrapes and stores forum discussions from Hexus Forums into an SQLite database with a CLI for browsing. 🚀",
+    "description": "The Vbulletin Forum Scraper is a Bun-powered tool that scrapes and stores forum discussions from Hexus Forums into an SQLite database with a CLI for browsing. \ud83d\ude80",
     "fork": false,
     "html_url": "https://github.com/milesburton/vbulletin-forum-scraper",
     "language": "TypeScript",
     "name": "vbulletin-forum-scraper",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:07Z",
+    "pushed_at": "2026-11-27T14:02:57Z",
     "stargazers_count": 2
   },
   {
     "archived": false,
-    "description": "Reusable project bootstrap: devcontainer, pre-commit guards, Astro/Starlight docs skeleton with style-guide + kitchen-sink, CI workflow patterns. Framework-agnostic — no assumptions about backend architecture.",
+    "description": "Reusable project bootstrap: devcontainer, pre-commit guards, Astro/Starlight docs skeleton with style-guide + kitchen-sink, CI workflow patterns. Framework-agnostic \u2014 no assumptions about backend architecture.",
     "fork": false,
     "html_url": "https://github.com/milesburton/veta-bootstrap",
     "language": "Shell",
     "name": "veta-bootstrap",
     "private": false,
-    "pushed_at": "2026-11-14T01:24:57Z",
+    "pushed_at": "2026-12-17T15:04:19Z",
     "stargazers_count": 0
   },
   {
@@ -1283,62 +1338,62 @@
     "language": "TypeScript",
     "name": "veta-trading-platform",
     "private": false,
-    "pushed_at": "2026-11-20T17:01:59Z",
+    "pushed_at": "2026-12-17T14:48:59Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "Scala Akka application to read data from Victron Blue Solar PV inverter, and push to thinkspeak",
     "fork": false,
     "html_url": "https://github.com/milesburton/victron-adapter",
     "language": "Scala",
     "name": "victron-adapter",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:25Z",
+    "pushed_at": "2026-11-27T14:02:59Z",
     "stargazers_count": 1
   },
   {
-    "archived": false,
+    "archived": true,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/wemo",
     "language": null,
     "name": "wemo",
     "private": false,
-    "pushed_at": "2026-04-12T15:35:41Z",
+    "pushed_at": "2026-11-27T14:03:01Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
+    "archived": true,
     "description": "wolf",
     "fork": true,
     "html_url": "https://github.com/milesburton/wolf",
     "language": "Python",
     "name": "wolf",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:24Z",
+    "pushed_at": "2026-11-27T16:40:28Z",
     "stargazers_count": 0
   },
   {
-    "archived": false,
-    "description": "🔧 WIP. Overlay a cartoon avatar over a video feed which interacts with users using AI",
+    "archived": true,
+    "description": "\ud83d\udd27 WIP. Overlay a cartoon avatar over a video feed which interacts with users using AI",
     "fork": false,
     "html_url": "https://github.com/milesburton/youtube-ai-avatar",
     "language": "TypeScript",
     "name": "youtube-ai-avatar",
     "private": false,
-    "pushed_at": "2026-09-13T09:05:35Z",
+    "pushed_at": "2026-12-06T17:16:29Z",
     "stargazers_count": 0
   },
   {
     "archived": false,
-    "description": "🔍🎥 AI-powered YouTube transcript processor that downloads, summarises, analyses sentiment & topics, and enables semantic search using Ollama, FAISS, and TypeScript. 🚀📜",
+    "description": "\ud83d\udd0d\ud83c\udfa5 AI-powered YouTube transcript processor that downloads, summarises, analyses sentiment & topics, and enables semantic search using Ollama, FAISS, and TypeScript. \ud83d\ude80\ud83d\udcdc",
     "fork": false,
     "html_url": "https://github.com/milesburton/youtube-semantic-search",
     "language": "TypeScript",
     "name": "youtube-semantic-search",
     "private": false,
-    "pushed_at": "2026-04-12T15:34:04Z",
+    "pushed_at": "2026-11-27T14:03:04Z",
     "stargazers_count": 0
   },
   {

@@ -27,7 +27,7 @@ const latestPosts = allPosts
 	});
 
 const featured = await loadFeaturedTiles();
-const recent = await loadRecentRepos();
+const recent = await loadRecentRepos(6);
 
 const videos = [
 	{
@@ -144,13 +144,20 @@ const more = [
 							))}
 						</ul>
 						<div class="featured-links">
-							<a href={project.href} target="_blank" rel="noreferrer" class="external">
-								GitHub
-								<SocialIcon name="external-link" size={12} class="external-icon" />
-							</a>
+							{project.githubHref && (
+								<a href={project.githubHref} target="_blank" rel="noreferrer" class="external">
+									GitHub
+									<SocialIcon name="external-link" size={12} class="external-icon" />
+								</a>
+							)}
 							{project.liveHref && (
 								<a href={project.liveHref} target="_blank" rel="noreferrer" class="featured-live-link">
 									Live site &rarr;
+								</a>
+							)}
+							{project.discordHref && (
+								<a href={project.discordHref} target="_blank" rel="noreferrer" class="featured-discord-link">
+									Discord &rarr;
 								</a>
 							)}
 						</div>
@@ -687,8 +694,9 @@ const more = [
 	.featured-links {
 		padding-top: 1rem;
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
-		gap: 1rem;
+		gap: 0.5rem 1rem;
 	}
 
 	.featured-links a {
@@ -714,11 +722,13 @@ const more = [
 		opacity: 1;
 	}
 
-	.featured-live-link {
+	.featured-live-link,
+	.featured-discord-link {
 		color: var(--accent-strong) !important;
 	}
 
-	.featured-live-link:hover {
+	.featured-live-link:hover,
+	.featured-discord-link:hover {
 		color: var(--accent) !important;
 	}
 
