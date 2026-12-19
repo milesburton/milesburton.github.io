@@ -18,6 +18,14 @@ const PAGES = [
 	{ name: 'topic-gateway', path: '/topics/radio/' },
 ];
 
+// The /live/ page frames Mirelight, which only lets milesburton.com frame it. Tests run on
+// localhost, so serve a stand-in instead of depending on (and being refused by) the live server.
+test.beforeEach(async ({ page }) => {
+	await page.route('https://mirelight.milesburton.com/**', (route) =>
+		route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Mirelight live</title>' }),
+	);
+});
+
 function collectConsoleErrors(page: Page): string[] {
 	const errors: string[] = [];
 	page.on('console', (msg) => {
