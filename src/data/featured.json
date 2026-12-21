@@ -18,6 +18,24 @@
 		}
 	},
 	{
+		"repo": "skywatch",
+		"title": "Skywatch",
+		"category": "Simulation · Browser",
+		"description": "An educational simulation of how radar and satellites watch the skies, seas and space around the UK: coverage, missile warning and fighter reaction times, with your own sensors and scenarios.",
+		"tags": [
+			"TypeScript",
+			"Canvas",
+			"d3-geo"
+		],
+		"liveHref": "https://milesburton.com/skywatch/",
+		"image": "skywatch",
+		"imageAlt": "Skywatch map of the UK and North Sea with radar coverage rings and fighters meeting an unknown track",
+		"screenshot": {
+			"url": "https://milesburton.com/skywatch/",
+			"waitMs": 5000
+		}
+	},
+	{
 		"repo": "mirelight",
 		"title": "Mirelight",
 		"category": "Game · Multiplayer",
@@ -72,24 +90,6 @@
 		"screenshot": {
 			"url": "https://milesburton.com/ashen-convoy/",
 			"waitMs": 5000
-		}
-	},
-	{
-		"repo": "buggy-racer-2027",
-		"title": "Buggy Racer 2027",
-		"category": "Game · Browser",
-		"description": "A retro arcade off-road racer in the style of mid-80s cabinets: race the clock, grab flags, jump logs and reach each checkpoint for more time. Keyboard or touch.",
-		"tags": [
-			"TypeScript",
-			"Arcade",
-			"Pixel art"
-		],
-		"liveHref": "https://milesburton.com/buggy-racer-2027/",
-		"image": "buggy-racer-2027",
-		"imageAlt": "Buggy Racer 2027 title screen in mid-80s pixel art",
-		"screenshot": {
-			"url": "https://milesburton.com/buggy-racer-2027/",
-			"waitMs": 3000
 		}
 	},
 	{

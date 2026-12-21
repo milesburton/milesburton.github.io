@@ -1100,6 +1100,17 @@
     "stargazers_count": 0
   },
   {
+    "archived": false,
+    "description": "Educational radar and sensor simulation for the UK and western Europe: coverage, aircraft, ships, satellites, ballistic missiles. Notional and approximate.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/skywatch",
+    "language": "TypeScript",
+    "name": "skywatch",
+    "private": false,
+    "pushed_at": "2026-12-21T13:20:38Z",
+    "stargazers_count": 0
+  },
+  {
     "archived": true,
     "description": "A Scala Akka application to communicate with the Soladin 600 Solar PV inverter and push it to pvoutput",
     "fork": false,
