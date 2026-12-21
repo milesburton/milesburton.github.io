@@ -18,6 +18,24 @@
 		}
 	},
 	{
+		"repo": "skywatch",
+		"title": "Skywatch",
+		"category": "Simulation · Browser",
+		"description": "An educational simulation of how radar and satellites watch the skies, seas and space around the UK: coverage, missile warning and fighter reaction times, with your own sensors and scenarios.",
+		"tags": [
+			"TypeScript",
+			"Canvas",
+			"d3-geo"
+		],
+		"liveHref": "https://milesburton.com/skywatch/",
+		"image": "skywatch",
+		"imageAlt": "Skywatch map of the UK and North Sea with radar coverage rings and fighters meeting an unknown track",
+		"screenshot": {
+			"url": "https://milesburton.com/skywatch/",
+			"waitMs": 5000
+		}
+	},
+	{
 		"repo": "mirelight",
 		"title": "Mirelight",
 		"category": "Game · Multiplayer",
