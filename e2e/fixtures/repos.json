@@ -595,6 +595,17 @@
   },
   {
     "archived": false,
+    "description": "Hedgerow: an original UK farm management sim about the pressures on British farming",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/hedgerow",
+    "language": "TypeScript",
+    "name": "hedgerow",
+    "private": false,
+    "pushed_at": "2026-12-23T14:12:13Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
     "description": "Hexus Archive @ MilesBurton.com: a forum for former Hexus.net members, with threads recovered from the Wayback Machine",
     "fork": false,
     "html_url": "https://github.com/milesburton/hexus-archive",
