@@ -18,6 +18,24 @@
 		}
 	},
 	{
+		"repo": "hedgerow",
+		"title": "Hedgerow",
+		"category": "Game · Browser",
+		"description": "A farm management sim about the pressures on British farming: keep a family farm going through the end of farm payments, inheritance tax, price shocks, floods and drought.",
+		"tags": [
+			"TypeScript",
+			"Canvas",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/hedgerow/",
+		"image": "hedgerow",
+		"imageAlt": "Hedgerow's farm map in summer, with crops, wildflower margins and the farmyard beside the brook",
+		"screenshot": {
+			"url": "https://milesburton.com/hedgerow/#demo",
+			"waitMs": 2000
+		}
+	},
+	{
 		"repo": "skywatch",
 		"title": "Skywatch",
 		"category": "Simulation · Browser",
@@ -194,22 +212,5 @@
 		"image": "night-watch",
 		"imageAlt": "Night Watch satellite ground station dashboard showing live tracking and an FFT waterfall",
 		"screenshot": null
-	},
-	{
-		"repo": "Arduino-Temperature-Control-Library",
-		"title": "Arduino Temperature Control Library",
-		"category": "Open Source",
-		"description": "The de-facto Arduino/ESP32 library for Maxim/Dallas 1-Wire temperature sensors (DS18B20 and family). Widely used across the embedded hobbyist and IoT ecosystem.",
-		"tags": [
-			"C++",
-			"Embedded",
-			"1-Wire"
-		],
-		"image": "arduino-dashboard",
-		"imageAlt": "Live sensor data dashboard showing a temperature graph over time",
-		"screenshot": {
-			"sketchUrl": "https://raw.githubusercontent.com/milesburton/Arduino-Temperature-Control-Library/HEAD/examples/ESP-WebServer/ESP-WebServer.ino",
-			"waitMs": 1500
-		}
 	}
 ]
