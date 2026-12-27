@@ -110,3 +110,9 @@ test('withdrawing on the privacy page stops recording and asks the server to for
 	expect(await page.evaluate(() => localStorage.getItem('replay-visitor'))).toBeNull();
 	expect(await page.evaluate(() => localStorage.getItem('replay-consent-v1'))).toBe('denied');
 });
+
+test('enabling replay leaves the site itself indexable', async ({ page }) => {
+	const res = await page.goto('/');
+	expect(res?.headers()['x-robots-tag']).toBeUndefined();
+	await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(0);
+});

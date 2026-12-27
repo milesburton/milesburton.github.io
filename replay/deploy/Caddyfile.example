@@ -6,10 +6,11 @@
 
 replay-ingest.home.arpa {
 	# Only the ingest routes are proxied; nothing else answers on this name.
-	@ingest path /v1/events /v1/forget /healthz
+	@ingest path /v1/events /v1/forget /healthz /robots.txt
 	handle @ingest {
 		reverse_proxy 127.0.0.1:8081
 	}
+	header X-Robots-Tag "noindex, nofollow, noarchive"
 	handle {
 		respond 404
 	}
@@ -19,6 +20,7 @@ replay-ingest.home.arpa {
 }
 
 replay.home.arpa {
+	header X-Robots-Tag "noindex, nofollow, noarchive"
 	reverse_proxy 127.0.0.1:8082
 	log {
 		output discard

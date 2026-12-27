@@ -6,6 +6,7 @@ import { Hono } from 'hono';
 import type { Authorise } from './access.js';
 import type { Config } from './config.js';
 import { getSession, listSessions, sessionEvents, sessionPageviews, type Db } from './db.js';
+import { noIndex } from './robots.js';
 import { computeStats } from './stats.js';
 import { playerPage, sessionsPage, statsPage } from './views.js';
 
@@ -66,6 +67,7 @@ export const createViewerApp = ({ db, config, authorise, now = Date.now }: Viewe
   const assets = loadAssets();
   const csp = contentSecurityPolicy(config.viewer.siteOrigins);
 
+  noIndex(app);
   app.get('/healthz', (c) => c.json({ ok: true }));
 
   app.use('*', async (c, next) => {

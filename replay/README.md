@@ -46,6 +46,10 @@ Recorded pages are visitor-supplied content, so the viewer replays them in an if
 without scripts and sends a CSP that blocks scripts and any image, style or font that is not
 from the viewer or the site itself.
 
+Both apps serve a disallow-all `robots.txt` and send `X-Robots-Tag: noindex, nofollow,
+noarchive` on every response, 401s and 404s included. This applies only to the replay hosts;
+milesburton.com itself stays crawlable (checked in `e2e-replay/`).
+
 ## Limits
 
 | Setting                | Default        | What happens                      |

@@ -4,6 +4,7 @@ import { gunzipSync } from 'node:zlib';
 import type { Config } from './config.js';
 import { dbSizeBytes, forgetVisitor, writeBatch, type Db } from './db.js';
 import { createRateLimiter } from './ratelimit.js';
+import { noIndex } from './robots.js';
 import { batchSchema, cleanPath, forgetSchema, referrerOrigin } from './schema.js';
 import { summariseUa } from './ua.js';
 
@@ -43,6 +44,7 @@ export const createIngestApp = ({ db, config, now = Date.now, clientKey }: Inges
   const limiter = createRateLimiter(config.ingest.ratePerMinute);
   const allowed = new Set(config.ingest.allowedOrigins);
 
+  noIndex(app);
   app.get('/healthz', (c) => c.json({ ok: true, ingest: config.ingest.enabled }));
 
   app.use('/v1/*', async (c, next) => {
