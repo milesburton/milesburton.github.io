@@ -1,0 +1,26 @@
+# Caddy on the replay host: TLS from the homelab ACME CA, both apps on loopback.
+{
+	acme_ca https://<homelab-ca>/acme/acme/directory
+	acme_ca_root /etc/caddy/homelab-ca-root.pem
+}
+
+replay-ingest.home.arpa {
+	# Only the ingest routes are proxied; nothing else answers on this name.
+	@ingest path /v1/events /v1/forget /healthz
+	handle @ingest {
+		reverse_proxy 127.0.0.1:8081
+	}
+	handle {
+		respond 404
+	}
+	log {
+		output discard
+	}
+}
+
+replay.home.arpa {
+	reverse_proxy 127.0.0.1:8082
+	log {
+		output discard
+	}
+}

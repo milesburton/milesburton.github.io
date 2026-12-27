@@ -15,6 +15,7 @@ const PAGES = [
 	{ name: 'wiki-section', path: '/wiki/engineering/' },
 	{ name: 'amateur-radio', path: '/amateur-radio/' },
 	{ name: 'contact', path: '/contact/' },
+	{ name: 'privacy', path: '/privacy/' },
 	{ name: 'topic-gateway', path: '/topics/radio/' },
 ];
 

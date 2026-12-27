@@ -1,0 +1,142 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ReplayControls from '../../components/replay/ReplayControls.astro';
+import { replayIngestUrl } from '../../lib/replay/config';
+
+const replayEnabled = replayIngestUrl() !== undefined;
+---
+
+<Layout title="Privacy" description="What milesburton.com collects, why, and how to change your choice.">
+	<main class="shell">
+		<PageHeader kicker="Privacy" title="Privacy">
+			<Fragment slot="intro">
+				This is a personal site run by Miles Burton in the UK. It has no adverts, no accounts and no tracking
+				cookies. This page explains the little that is collected and how to control it.
+			</Fragment>
+		</PageHeader>
+
+		<article class="prose">
+			<h2>Session recording (only with your permission)</h2>
+			{
+				replayEnabled ? (
+					<p>
+						When you first visit, a banner asks whether your visit may be recorded. Nothing is recorded unless you
+						choose <strong>Allow recording</strong>, and nothing is recorded if your browser sends a Do Not Track or
+						Global Privacy Control signal.
+					</p>
+				) : (
+					<p>
+						Session recording is not switched on at the moment, so nothing described in this section is collected.
+						If it is switched on, a banner will ask for your permission first.
+					</p>
+				)
+			}
+			<p>If you allow it, the site records:</p>
+			<ul>
+				<li>what the page showed, where you scrolled and what you clicked, so the visit can be replayed;</li>
+				<li>which pages you viewed, for how long, how far down you scrolled and the website that linked you here (its domain only);</li>
+				<li>your screen size and a broad description of your device (for example "desktop, Firefox on Linux").</li>
+			</ul>
+			<p>It does not record:</p>
+			<ul>
+				<li>anything you type: every input box is masked before it leaves your browser;</li>
+				<li>your IP address, or the full browser identification string;</li>
+				<li>web addresses' query strings, embedded videos or other sites' frames.</li>
+			</ul>
+			<p>
+				<strong>Why:</strong> to see which pages people read and where they get stuck, and to produce simple visitor
+				statistics. The legal basis is your consent, which you can withdraw at any time.
+			</p>
+			<p>
+				<strong>Where and for how long:</strong> recordings are sent to a small server run by me in the UK, through
+				Cloudflare (which passes the traffic on and sees your IP address in transit, as it does for any site it
+				carries). Only I can view them. They are deleted automatically after 30 days and are not included in backups.
+				They are never sold or shared.
+			</p>
+			<p>
+				<strong>Your browser stores</strong> your choice, and if you allowed recording a random identifier, so the
+				site can remember your answer and delete your recordings on request. These are kept in your browser's local
+				storage and are not cookies sent to any server.
+			</p>
+			{replayEnabled && <h3>Change your choice</h3>}
+			<ReplayControls />
+			{
+				replayEnabled && (
+					<p class="muted">
+						Withdrawing deletes every recording linked to this browser's identifier. If you have cleared your browser's
+						storage since, <a href="/contact/">contact me</a> with the date of your visit instead.
+					</p>
+				)
+			}
+
+			<h2>Things that happen on every visit</h2>
+			<ul>
+				<li>
+					<strong>Hosting:</strong> the site is served by GitHub Pages. GitHub may log your IP address for security
+					and operations; see GitHub's privacy statement.
+				</li>
+				<li>
+					<strong>Fonts:</strong> text is displayed with fonts loaded from Google Fonts, so your browser connects to
+					Google, which receives your IP address.
+				</li>
+				<li>
+					<strong>Videos:</strong> some blog posts embed YouTube videos. YouTube may set cookies when a page with a
+					video loads.
+				</li>
+				<li>
+					<strong>Theme:</strong> if you switch between light and dark mode, the choice is kept in your browser's
+					local storage.
+				</li>
+			</ul>
+			<p>
+				GitHub, Google, YouTube and Cloudflare are US companies and may process data outside the UK under their own
+				safeguards.
+			</p>
+
+			<h2>Your rights</h2>
+			<p>
+				Under UK data protection law you can ask to see or delete data about you, or object to its use. Use the
+				buttons above or <a href="/contact/">contact me</a>. If you are unhappy with the answer you can complain to
+				the Information Commissioner's Office (ico.org.uk).
+			</p>
+
+			<p class="muted">Last updated 27 December 2026.</p>
+		</article>
+	</main>
+</Layout>
+
+<style>
+	main.shell {
+		--shell-max-width: 720px;
+	}
+
+	.prose h2 {
+		margin: 2rem 0 0.75rem;
+		font-size: 1.25rem;
+	}
+
+	.prose h3 {
+		margin: 1.5rem 0 0.5rem;
+		font-size: 1.05rem;
+	}
+
+	.prose p,
+	.prose li {
+		color: var(--text-body);
+		line-height: 1.65;
+	}
+
+	.prose ul {
+		padding-left: 1.4rem;
+	}
+
+	.prose a {
+		color: var(--accent-strong);
+	}
+
+	.muted {
+		font-size: 0.85rem;
+		color: var(--text-dim) !important;
+	}
+</style>

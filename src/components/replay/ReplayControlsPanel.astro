@@ -1,0 +1,90 @@
+---
+interface Props {
+	ingestUrl: string;
+}
+const { ingestUrl } = Astro.props;
+---
+
+<div id="replay-controls" class="replay-controls" data-ingest={ingestUrl}>
+	<p>
+		Your current choice: <strong data-replay-status>not chosen yet</strong>
+	</p>
+	<div class="replay-actions">
+		<button type="button" data-replay-allow>Allow recording</button>
+		<button type="button" data-replay-withdraw>Stop recording and delete my recordings</button>
+	</div>
+	<p class="replay-result" data-replay-result aria-live="polite"></p>
+</div>
+
+<script>
+	import { currentDecision, setConsent } from '../../lib/replay/client';
+
+	const root = document.getElementById('replay-controls');
+	const ingest = root?.dataset.ingest;
+	if (root && ingest) {
+		const status = root.querySelector<HTMLElement>('[data-replay-status]');
+		const result = root.querySelector<HTMLElement>('[data-replay-result]');
+		const labels = { granted: 'recording allowed', denied: 'not recorded', ask: 'not chosen yet' };
+		const show = () => {
+			if (status) status.textContent = labels[currentDecision()];
+		};
+		show();
+		root.querySelector('[data-replay-allow]')?.addEventListener('click', async () => {
+			await setConsent(ingest, 'granted');
+			show();
+			if (result) {
+				result.textContent =
+					currentDecision() === 'granted'
+						? 'Recording allowed. Thank you.'
+						: 'Your browser sends a do-not-track or Global Privacy Control signal, so nothing is recorded.';
+			}
+			document.getElementById('replay-consent')?.setAttribute('hidden', '');
+		});
+		root.querySelector('[data-replay-withdraw]')?.addEventListener('click', async () => {
+			await setConsent(ingest, 'denied');
+			show();
+			if (result) result.textContent = 'Recording stopped. Any recordings from this browser have been deleted.';
+			document.getElementById('replay-consent')?.setAttribute('hidden', '');
+		});
+	}
+</script>
+
+<style>
+	.replay-controls {
+		margin: 1.25rem 0 2rem;
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--border-strong);
+		border-radius: 10px;
+		background: var(--bg-card);
+	}
+
+	.replay-actions {
+		display: flex;
+		gap: 0.6rem;
+		flex-wrap: wrap;
+	}
+
+	button {
+		padding: 0.55rem 0.9rem;
+		border-radius: 6px;
+		border: 1px solid var(--border-strong);
+		background: var(--bg-raised);
+		color: var(--text);
+		font: inherit;
+		font-size: 0.9rem;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	button:hover,
+	button:focus-visible {
+		border-color: var(--accent);
+		color: var(--accent-strong);
+	}
+
+	.replay-result {
+		margin: 0.8rem 0 0;
+		font-size: 0.88rem;
+		color: var(--text-muted);
+	}
+</style>
