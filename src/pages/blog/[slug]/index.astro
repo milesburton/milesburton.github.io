@@ -62,6 +62,10 @@ const articleSchema = {
 	</main>
 </Layout>
 
+<script>
+	import '../../../scripts/video-facade';
+</script>
+
 <style>
 	main.shell {
 		--shell-max-width: 720px;
@@ -194,6 +198,19 @@ const articleSchema = {
 
 	.post-body :global(iframe) {
 		max-width: 100%;
+	}
+
+	/* YouTube facade: same 640px centred footprint as the old embeds. */
+	.post-body :global(.video-thumb),
+	.post-body :global(.video-embed) {
+		max-width: 640px;
+		margin: 0 auto 1.1rem;
+	}
+
+	.post-body :global(.video-thumb img) {
+		height: 100%;
+		margin: 0;
+		border-radius: 0;
 	}
 
 	.post-body :global(table) {
