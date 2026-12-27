@@ -1,16 +1,23 @@
 # Caddy on the replay host: TLS from the homelab ACME CA, both apps on loopback.
+# The per-site tls block is needed: without it Caddy issues .home.arpa certs from its own
+# internal CA instead of acme_ca. `header ?` only fills X-Robots-Tag when the app has not.
 {
 	acme_ca https://<homelab-ca>/acme/acme/directory
 	acme_ca_root /etc/caddy/homelab-ca-root.pem
 }
 
 replay-ingest.home.arpa {
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
 	# Only the ingest routes are proxied; nothing else answers on this name.
 	@ingest path /v1/events /v1/forget /healthz /robots.txt
 	handle @ingest {
 		reverse_proxy 127.0.0.1:8081
 	}
-	header X-Robots-Tag "noindex, nofollow, noarchive"
+	header ?X-Robots-Tag "noindex, nofollow, noarchive"
 	handle {
 		respond 404
 	}
@@ -20,7 +27,12 @@ replay-ingest.home.arpa {
 }
 
 replay.home.arpa {
-	header X-Robots-Tag "noindex, nofollow, noarchive"
+	tls {
+		issuer acme {
+			disable_http_challenge
+		}
+	}
+	header ?X-Robots-Tag "noindex, nofollow, noarchive"
 	reverse_proxy 127.0.0.1:8082
 	log {
 		output discard
