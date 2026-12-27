@@ -45,13 +45,16 @@ npm run dev
 
 ## Featured projects
 
-The homepage's Featured Projects tiles are driven by [src/data/featured.json](src/data/featured.json) (order, copy, tags, optional `liveHref` and `discordHref`) and [src/lib/featured.ts](src/lib/featured.ts), which adds the repo URL and star count from the GitHub API at build time. Keep the count a multiple of 3 (the grid is 3 wide and a test forbids a part-filled last row).
+The homepage's Featured Projects tiles are driven by [src/data/featured.json](src/data/featured.json) (copy, tags, optional `liveHref` and `discordHref`) and [src/lib/featured.ts](src/lib/featured.ts), which adds the repo URL and star count from the GitHub API at build time. Keep the count a multiple of 3 (the grid is 3 wide and a test forbids a part-filled last row).
+
+- **Order:** the repos in [src/data/featured-pins.json](src/data/featured-pins.json) come first, in that order (VETA, then the Arduino library). The rest follow by their last commit on the default branch, newest first, looked up from the GitHub API at build time ([src/lib/featured-order.ts](src/lib/featured-order.ts)). Bot commits (Dependabot, screenshot updates) are skipped, and the repo's `pushed_at` is not used because any branch push moves it. A repo the build token cannot read has no date and goes last: in CI that is any private repo (such as Mirelight) unless the optional `FEATURED_READ_TOKEN` secret holds a read-only token that can see it. The order in `featured.json` only breaks ties. Tests use `e2e/fixtures/last-commits.json` (`LAST_COMMITS_FIXTURE`).
+- **This site's own repo** is never listed: not as a tile, on the Projects page, on topic pages or under Recently Active.
 
 - **Links:** GitHub (only when the repo is public; a private repo such as Mirelight gets no GitHub link rather than a 404), Live site, and Discord. Use a Discord invite that never expires.
 
 - **Screenshots** are captured with Playwright by `node scripts/capture-featured.mjs` for every tile with a `screenshot` entry: `url` (optionally `clickText` to pass a sign-in screen, and `waitMs`), or `sketchUrl` (extracts the dashboard HTML from an Arduino sketch and serves it with mocked sensor data). Output goes to `public/images/projects/<image>.jpg`. A failed capture keeps the previous image and never fails the build.
 - **Projects page thumbnails:** `node scripts/capture-thumbnails.mjs` renders a card with Playwright for each repo with no committed thumbnail (output in the gitignored `public/project-media/generated/`), replacing GitHub's rate-limited OpenGraph service.
-- **Placeholder:** a tile with no image file renders its project name in a fixed 2:1 box (no alt text, no 404). Night Watch uses it until its repo gets a demo mode. Each tile's last good capture is committed in `public/images/projects/`, so tests and failed captures still have an image.
+- **Placeholder:** a tile with no image file renders its project name in a fixed 2:1 box (no alt text, no 404). Each tile's last good capture is committed in `public/images/projects/`, so tests and failed captures still have an image.
 - **Recently Active:** the homepage also lists the six latest public repos that are not featured, from the GitHub API at build time.
 - **Daily refresh:** [deploy.yml](.github/workflows/deploy.yml) also runs on a daily cron: capture screenshots, render cards, rebuild from live GitHub data, deploy. `BUILD_TIME` stamps the footer. Nothing is committed by the bot.
 - **Tests** build against `e2e/fixtures/repos.json` (`REPOS_FIXTURE`), so visual baselines don't change with live star counts or API rate limits. Refresh the fixture deliberately when repos change.

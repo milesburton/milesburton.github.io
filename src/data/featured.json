@@ -200,17 +200,20 @@
 		}
 	},
 	{
-		"repo": "night-watch",
-		"title": "Night Watch",
-		"category": "Open Source · SDR",
-		"description": "A satellite ground station app for METEOR-M LRPT and ISS SSTV reception, with live pass tracking, an FFT waterfall, and automatic scheduling. Docker-ready for Raspberry Pi 4/5.",
+		"repo": "Arduino-Temperature-Control-Library",
+		"title": "Arduino Temperature Control Library",
+		"category": "Open Source",
+		"description": "The de-facto Arduino/ESP32 library for Maxim/Dallas 1-Wire temperature sensors (DS18B20 and family). Widely used across the embedded hobbyist and IoT ecosystem.",
 		"tags": [
-			"TypeScript",
-			"SDR",
-			"Raspberry Pi"
+			"C++",
+			"Embedded",
+			"1-Wire"
 		],
-		"image": "night-watch",
-		"imageAlt": "Night Watch satellite ground station dashboard showing live tracking and an FFT waterfall",
-		"screenshot": null
+		"image": "arduino-dashboard",
+		"imageAlt": "Live sensor data dashboard showing a temperature graph over time",
+		"screenshot": {
+			"sketchUrl": "https://raw.githubusercontent.com/milesburton/Arduino-Temperature-Control-Library/HEAD/examples/ESP-WebServer/ESP-WebServer.ino",
+			"waitMs": 1500
+		}
 	}
 ]
