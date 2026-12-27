@@ -1,6 +1,15 @@
 ---
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+// Self-hosted IBM Plex (same weights as the old Google Fonts link), so no
+// request goes to fonts.googleapis.com / fonts.gstatic.com.
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-sans/700.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '@fontsource/ibm-plex-mono/600.css';
 
 interface Props {
 	title?: string;
@@ -91,13 +100,6 @@ const currentPath = Astro.url.pathname;
 		<meta name="description" content={description} />
 		<link rel="canonical" href={canonicalURL} />
 		<link rel="alternate" type="application/rss+xml" title="Miles Burton" href="/rss.xml" />
-
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
-			rel="stylesheet"
-		/>
 
 		<meta property="og:type" content={type} />
 		<meta property="og:title" content={title === 'Miles Burton' ? title : `${title} | milesburton.com`} />
