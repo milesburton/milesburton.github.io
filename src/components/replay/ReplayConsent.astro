@@ -1,0 +1,10 @@
+---
+// Session replay entry point. Renders nothing at all unless the site is built with
+// PUBLIC_REPLAY_INGEST_URL, so a build without it ships no banner, script or recorder.
+import ReplayBanner from './ReplayBanner.astro';
+import { replayIngestUrl } from '../../lib/replay/config';
+
+const ingestUrl = replayIngestUrl();
+---
+
+{ingestUrl && <ReplayBanner ingestUrl={ingestUrl} />}

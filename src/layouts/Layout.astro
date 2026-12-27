@@ -1,6 +1,7 @@
 ---
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+import ReplayConsent from '../components/replay/ReplayConsent.astro';
 
 interface Props {
 	title?: string;
@@ -167,6 +168,7 @@ const currentPath = Astro.url.pathname;
 			</div>
 			<SiteFooter />
 		</div>
+		<ReplayConsent />
 	</body>
 </html>
 

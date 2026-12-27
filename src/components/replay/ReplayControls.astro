@@ -1,0 +1,9 @@
+---
+// Consent controls on the privacy page. Renders nothing unless session replay is built in.
+import ReplayControlsPanel from './ReplayControlsPanel.astro';
+import { replayIngestUrl } from '../../lib/replay/config';
+
+const ingestUrl = replayIngestUrl();
+---
+
+{ingestUrl && <ReplayControlsPanel ingestUrl={ingestUrl} />}

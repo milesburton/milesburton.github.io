@@ -1,0 +1,98 @@
+---
+interface Props {
+	ingestUrl: string;
+}
+const { ingestUrl } = Astro.props;
+---
+
+<section
+	id="replay-consent"
+	class="replay-consent"
+	data-ingest={ingestUrl}
+	aria-labelledby="replay-consent-title"
+	aria-describedby="replay-consent-text"
+	hidden
+>
+	<h2 id="replay-consent-title">Can I record your visit?</h2>
+	<p id="replay-consent-text">
+		With your permission this site records how its pages are used (what is on screen, scrolling and clicks) so I
+		can see what people read and improve it. Anything you type is hidden, no IP address is stored, and recordings
+		are deleted after 30 days. <a href="/privacy/">Privacy details</a>
+	</p>
+	<div class="replay-actions">
+		<button type="button" data-replay-accept>Allow recording</button>
+		<button type="button" data-replay-decline>No thanks</button>
+	</div>
+</section>
+
+<script>
+	import { initReplay } from '../../lib/replay/client';
+
+	const banner = document.getElementById('replay-consent');
+	const ingest = banner?.dataset.ingest;
+	if (ingest) initReplay(ingest, banner);
+</script>
+
+<style>
+	.replay-consent {
+		position: fixed;
+		z-index: 50;
+		left: 1rem;
+		right: 1rem;
+		bottom: calc(var(--footer-height) + 1rem);
+		max-width: 34rem;
+		margin-left: auto;
+		padding: 1.1rem 1.25rem;
+		background: var(--bg-card);
+		border: 1px solid var(--border-strong);
+		border-radius: 10px;
+		box-shadow: 0 12px 32px var(--overlay-shadow);
+		color: var(--text);
+	}
+
+	.replay-consent[hidden] {
+		display: none;
+	}
+
+	h2 {
+		margin: 0 0 0.4rem;
+		font-size: 1rem;
+	}
+
+	p {
+		margin: 0 0 0.9rem;
+		font-size: 0.88rem;
+		line-height: 1.5;
+		color: var(--text-body);
+	}
+
+	a {
+		color: var(--accent-strong);
+	}
+
+	.replay-actions {
+		display: flex;
+		gap: 0.6rem;
+		flex-wrap: wrap;
+	}
+
+	/* Both choices carry equal weight: same size, same style. */
+	button {
+		flex: 1 1 10rem;
+		padding: 0.55rem 0.9rem;
+		border-radius: 6px;
+		border: 1px solid var(--border-strong);
+		background: var(--bg-raised);
+		color: var(--text);
+		font: inherit;
+		font-size: 0.9rem;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	button:hover,
+	button:focus-visible {
+		border-color: var(--accent);
+		color: var(--accent-strong);
+	}
+</style>
