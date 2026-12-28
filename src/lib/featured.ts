@@ -1,7 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import featuredData from '../data/featured.json';
-import { fetchOwnedRepos } from './github';
+import featuredPins from '../data/featured-pins.json';
+import { orderFeatured } from './featured-order';
+import { fetchLastCommitDates, fetchOwnedRepos, SITE_REPO } from './github';
 
 export interface FeaturedProject {
 	repo: string;
@@ -49,9 +51,14 @@ export function starLabel(stars: number): string | null {
 	return null;
 }
 
+// Tiles in display order: the pins in src/data/featured-pins.json first, then the
+// rest by their last (non-bot) commit, newest first.
 export async function loadFeaturedTiles(): Promise<FeaturedTile[]> {
-	const repos = await fetchOwnedRepos('milesburton');
-	return featuredProjects.map((project) => {
+	const [repos, lastCommit] = await Promise.all([
+		fetchOwnedRepos('milesburton'),
+		fetchLastCommitDates('milesburton', featuredProjects.map((p) => p.repo)),
+	]);
+	return orderFeatured(featuredProjects, featuredPins, lastCommit, SITE_REPO).map((project) => {
 		const repo = repos.find((r) => r.name === project.repo);
 		const stars = repo ? starLabel(repo.stargazers_count) : null;
 		return {
@@ -78,7 +85,7 @@ export async function loadRecentRepos(limit = 4): Promise<RecentRepo[]> {
 	const repos = await fetchOwnedRepos('milesburton');
 	const featuredNames = new Set(featuredProjects.map((p) => p.repo));
 	return repos
-		.filter((r) => !featuredNames.has(r.name) && !r.name.endsWith('.github.io') && r.description)
+		.filter((r) => !featuredNames.has(r.name) && r.description)
 		.sort((a, b) => new Date(b.pushed_at).valueOf() - new Date(a.pushed_at).valueOf())
 		.slice(0, limit)
 		.map((r) => ({ name: r.name, href: r.html_url, description: r.description ?? '', language: r.language, pushedAt: r.pushed_at }));

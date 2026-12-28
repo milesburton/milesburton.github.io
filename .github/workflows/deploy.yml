@@ -51,7 +51,9 @@ jobs:
       - name: Build site
         run: BUILD_TIME=$(date -u +%Y-%m-%dT%H:%M:%SZ) npm run build
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional read-only token that can see private featured repos (e.g. Mirelight),
+          # so their last commit date counts in the tile order. Falls back to GITHUB_TOKEN.
+          GH_TOKEN: ${{ secrets.FEATURED_READ_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
