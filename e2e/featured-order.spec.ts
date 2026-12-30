@@ -46,6 +46,7 @@ test.describe('homepage featured projects', () => {
 		expect(titles).toEqual([
 			'VETA Trading Platform',
 			'Arduino Temperature Control Library',
+			'Everborough',
 			'Skywatch',
 			'Mirelight',
 			'Hedgerow',
@@ -54,7 +55,6 @@ test.describe('homepage featured projects', () => {
 			'Canopy Raid',
 			'Somalia Relief Airlift',
 			'Ashen Convoy',
-			'Pebblefolk',
 			'esheep',
 		]);
 	});

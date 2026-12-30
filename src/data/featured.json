@@ -18,6 +18,21 @@
 		}
 	},
 	{
+		"repo": "everborough",
+		"title": "Everborough",
+		"category": "Game · Browser",
+		"description": "A 3D city builder set in a river valley: grow a village into a city, see it through wildfires and earthquakes, launch for space, then watch nature take the valley back.",
+		"tags": [
+			"TypeScript",
+			"Three.js",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/everborough/",
+		"image": "everborough",
+		"imageAlt": "Everborough city of tower blocks beside a river, with a road bridge and wooded hills behind",
+		"screenshot": null
+	},
+	{
 		"repo": "hedgerow",
 		"title": "Hedgerow",
 		"category": "Game · Browser",
@@ -108,24 +123,6 @@
 		"screenshot": {
 			"url": "https://milesburton.com/ashen-convoy/",
 			"waitMs": 5000
-		}
-	},
-	{
-		"repo": "pebblefolk",
-		"title": "Pebblefolk",
-		"category": "Game · Puzzle",
-		"description": "A browser puzzle game: little pebblefolk walk blindly forward, and you hand out jobs (blockers, diggers, builders) to get enough of them home through the door.",
-		"tags": [
-			"TypeScript",
-			"Puzzle",
-			"Canvas"
-		],
-		"liveHref": "https://milesburton.com/pebblefolk/",
-		"image": "pebblefolk",
-		"imageAlt": "A Pebblefolk level with pebblefolk walking across the terrain",
-		"screenshot": {
-			"url": "https://milesburton.com/pebblefolk/",
-			"waitMs": 3000
 		}
 	},
 	{
