@@ -408,6 +408,17 @@
   },
   {
     "archived": false,
+    "description": "Browser city builder: grow a riverside village into a city, survive wildfires and earthquakes, then watch nature take the valley back. Original game, Three.js.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/everborough",
+    "language": "TypeScript",
+    "name": "everborough",
+    "private": false,
+    "pushed_at": "2026-12-30T00:32:06Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/Exploring-warnings",
