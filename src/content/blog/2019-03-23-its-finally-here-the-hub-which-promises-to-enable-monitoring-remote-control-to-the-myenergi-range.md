@@ -37,6 +37,6 @@ featuredImage: "/blog-media/2019/03/2019-03-23-13.08.44.jpg"
 
 
 <figure class="wp-block-embed-youtube wp-block-embed is-type-rich wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<span class="embed-youtube" style="text-align:center; display: block;"><iframe loading="lazy" class="youtube-player" width="640" height="360" src="https://www.youtube.com/embed/NSprY1_zmVY?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe></span>
+<span class="embed-youtube" style="text-align:center; display: block;"><button type="button" class="video-thumb" data-video-id="NSprY1_zmVY" aria-label="Play video: Unboxing the myEnergi Hub (Part 1)"><img src="/images/video-thumbs/NSprY1_zmVY.jpg" alt="" loading="lazy" width="480" height="360" /><span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M8 5v14l11-7z" /></svg></span></button></span>
 </div></figure>
 

@@ -1,6 +1,15 @@
 ---
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+// Self-hosted IBM Plex (same weights as the old Google Fonts link), so no
+// request goes to fonts.googleapis.com / fonts.gstatic.com.
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-sans/700.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '@fontsource/ibm-plex-mono/600.css';
 
 interface Props {
 	title?: string;
@@ -92,13 +101,6 @@ const currentPath = Astro.url.pathname;
 		<meta name="description" content={description} />
 		<link rel="canonical" href={canonicalURL} />
 		<link rel="alternate" type="application/rss+xml" title="Miles Burton" href="/rss.xml" />
-
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
-			rel="stylesheet"
-		/>
 
 		<meta property="og:type" content={type} />
 		<meta property="og:title" content={title === 'Miles Burton' ? title : `${title} | milesburton.com`} />
@@ -445,6 +447,61 @@ const currentPath = Astro.url.pathname;
 		max-width: var(--shell-max-width, 780px);
 		margin: 0 auto;
 		padding: var(--shell-padding-top, 4rem) 2rem 5rem;
+	}
+
+	/* Click-to-load YouTube facade (see src/scripts/video-facade.ts), used on
+	   the home page and in blog posts. */
+	.video-thumb {
+		display: block;
+		width: 100%;
+		position: relative;
+		border-radius: 10px;
+		overflow: hidden;
+		border: 1px solid var(--border);
+		background: var(--bg-raised);
+		aspect-ratio: 16 / 9;
+		padding: 0;
+		font: inherit;
+		cursor: pointer;
+	}
+
+	.video-thumb img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+		transition: transform 200ms ease;
+	}
+
+	.video-thumb:hover img {
+		transform: scale(1.04);
+	}
+
+	.video-embed {
+		display: block;
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		border-radius: 10px;
+		border: 1px solid var(--border);
+	}
+
+	.play-icon {
+		position: absolute;
+		inset: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin: auto;
+		width: 2.75rem;
+		height: 2.75rem;
+		border-radius: 50%;
+		background: rgba(0, 0, 0, 0.55);
+		color: #fff;
+		transition: background 130ms ease;
+	}
+
+	.video-thumb:hover .play-icon {
+		background: var(--accent-strong);
 	}
 </style>
 

@@ -242,7 +242,7 @@ const more = [
 							data-video-id={video.id}
 							aria-label={`Play video: ${video.title}`}
 						>
-							<img src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`} alt="" loading="lazy" />
+							<img src={`/images/video-thumbs/${video.id}.jpg`} alt="" loading="lazy" />
 							<span class="play-icon" aria-hidden="true">
 								<svg viewBox="0 0 24 24" width="20" height="20">
 									<path fill="currentColor" d="M8 5v14l11-7z" />
@@ -284,20 +284,7 @@ const more = [
 </Layout>
 
 <script>
-	document.querySelectorAll<HTMLButtonElement>('.video-thumb[data-video-id]').forEach((thumb) => {
-		thumb.addEventListener('click', () => {
-			const id = thumb.dataset.videoId;
-			if (!id) return;
-			const iframe = document.createElement('iframe');
-			iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
-			iframe.title = thumb.getAttribute('aria-label') ?? 'YouTube video player';
-			iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-			iframe.allowFullscreen = true;
-			iframe.loading = 'lazy';
-			iframe.className = 'video-embed';
-			thumb.replaceWith(iframe);
-		});
-	});
+	import '../scripts/video-facade';
 </script>
 
 <style>
@@ -388,59 +375,6 @@ const more = [
 		display: block;
 		text-decoration: none;
 		color: inherit;
-	}
-
-	.video-thumb {
-		display: block;
-		width: 100%;
-		position: relative;
-		border-radius: 10px;
-		overflow: hidden;
-		border: 1px solid var(--border);
-		background: var(--bg-raised);
-		aspect-ratio: 16 / 9;
-		padding: 0;
-		font: inherit;
-		cursor: pointer;
-	}
-
-	.video-thumb img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		display: block;
-		transition: transform 200ms ease;
-	}
-
-	.video-thumb:hover img {
-		transform: scale(1.04);
-	}
-
-	.video-embed {
-		display: block;
-		width: 100%;
-		aspect-ratio: 16 / 9;
-		border-radius: 10px;
-		border: 1px solid var(--border);
-	}
-
-	.play-icon {
-		position: absolute;
-		inset: 0;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		margin: auto;
-		width: 2.75rem;
-		height: 2.75rem;
-		border-radius: 50%;
-		background: rgba(0, 0, 0, 0.55);
-		color: #fff;
-		transition: background 130ms ease;
-	}
-
-	.video-thumb:hover .play-icon {
-		background: var(--accent-strong);
 	}
 
 	.video-kicker {
