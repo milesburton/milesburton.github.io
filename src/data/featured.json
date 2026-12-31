@@ -1,5 +1,59 @@
 [
 	{
+		"repo": "ski-run",
+		"title": "Ski Run",
+		"category": "Game · Browser",
+		"description": "A relaxed descent below the Lauberhorn on real Swiss terrain: no clock or score, just stop, look at the Eiger and sit on a terrace.",
+		"tags": [
+			"TypeScript",
+			"Three.js",
+			"Terrain data"
+		],
+		"liveHref": "https://milesburton.com/ski-run/",
+		"image": "ski-run",
+		"imageAlt": "A skier on a snow slope heading towards a mountain hut, with Alpine peaks behind",
+		"screenshot": {
+			"url": "https://milesburton.com/ski-run/",
+			"waitMs": 6000
+		}
+	},
+	{
+		"repo": "buggy-racer-2027",
+		"title": "Buggy Racer 2027",
+		"category": "Game · Browser",
+		"description": "An original mid-1980s style off-road racer with forking routes, loop-the-loops, flags and jumps.",
+		"tags": [
+			"TypeScript",
+			"Canvas",
+			"Pixel art"
+		],
+		"liveHref": "https://milesburton.com/buggy-racer-2027/",
+		"image": "buggy-racer-2027",
+		"imageAlt": "The Buggy Racer 2027 buggy on a desert road in chunky pixel art",
+		"screenshot": {
+			"url": "https://milesburton.com/buggy-racer-2027/",
+			"waitMs": 3000
+		}
+	},
+	{
+		"repo": "out-of-balance",
+		"title": "Out of Balance",
+		"category": "Game · Browser",
+		"description": "A game for software engineers inspired by the Post Office Horizon scandal: find, prevent and prove faults in a branch computer system before a clerk is blamed for them.",
+		"tags": [
+			"TypeScript",
+			"Three.js",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/out-of-balance/",
+		"image": "out-of-balance",
+		"imageAlt": "The Out of Balance shop counter, with a till screen, receipt roll and coins",
+		"screenshot": {
+			"url": "https://milesburton.com/out-of-balance/",
+			"waitMs": 6000
+		}
+	},
+	{
 		"repo": "hexus-archive",
 		"title": "Hexus Archive",
 		"category": "Community · Live",
