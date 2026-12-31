@@ -1,5 +1,23 @@
 [
 	{
+		"repo": "out-of-balance",
+		"title": "Out of Balance",
+		"category": "Game · Browser",
+		"description": "A game for software engineers inspired by the Post Office Horizon scandal: find, prevent and prove faults in a branch computer system before a clerk is blamed for them.",
+		"tags": [
+			"TypeScript",
+			"Three.js",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/out-of-balance/",
+		"image": "out-of-balance",
+		"imageAlt": "The Out of Balance shop counter, with a till screen, receipt roll and coins",
+		"screenshot": {
+			"url": "https://milesburton.com/out-of-balance/",
+			"waitMs": 6000
+		}
+	},
+	{
 		"repo": "hexus-archive",
 		"title": "Hexus Archive",
 		"category": "Community · Live",
