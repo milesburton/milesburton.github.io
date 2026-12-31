@@ -46,6 +46,9 @@ test.describe('homepage featured projects', () => {
 		expect(titles).toEqual([
 			'VETA Trading Platform',
 			'Arduino Temperature Control Library',
+			'Out of Balance',
+			'Buggy Racer 2027',
+			'Ski Run',
 			'Everborough',
 			'Skywatch',
 			'Mirelight',
