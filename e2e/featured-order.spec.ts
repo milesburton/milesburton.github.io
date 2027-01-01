@@ -72,3 +72,12 @@ test('sidebar links to the contact page', async ({ page }) => {
 	await page.goto('/');
 	await expect(page.locator('.sidebar nav a[href="/contact/"]')).toHaveText('Contact');
 });
+
+for (const sub of ['', 'docs/']) {
+	test(`the old /ski-run/${sub} address redirects to /last-lift/${sub}`, async ({ page }) => {
+		// The game is a separate Pages site, so stand in for it here.
+		await page.route('**/last-lift/**', (route) => route.fulfill({ contentType: 'text/html', body: 'game' }));
+		await page.goto(`/ski-run/${sub}index.html?v=1#top`);
+		await page.waitForURL(`**/last-lift/${sub}?v=1#top`);
+	});
+}

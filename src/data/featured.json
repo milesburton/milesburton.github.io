@@ -1,6 +1,6 @@
 [
 	{
-		"repo": "ski-run",
+		"repo": "last-lift",
 		"title": "Last Lift",
 		"category": "Game · Browser",
 		"description": "A relaxed descent below the Lauberhorn on real Swiss terrain: no clock or score, just stop, look at the Eiger and sit on a terrace.",
@@ -9,11 +9,11 @@
 			"Three.js",
 			"Terrain data"
 		],
-		"liveHref": "https://milesburton.com/ski-run/",
-		"image": "ski-run",
+		"liveHref": "https://milesburton.com/last-lift/",
+		"image": "last-lift",
 		"imageAlt": "A skier in an orange jacket on a snow ridge, facing the Eiger, Mönch and Jungfrau",
 		"screenshot": {
-			"url": "https://milesburton.com/ski-run/",
+			"url": "https://milesburton.com/last-lift/",
 			"clickText": "The Shoulder",
 			"waitMs": 8000
 		}
