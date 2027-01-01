@@ -47,7 +47,7 @@ test.describe('homepage featured projects', () => {
 			'VETA Trading Platform',
 			'Arduino Temperature Control Library',
 			'Last Lift',
-			'Spithead',
+			'Oceanfarer',
 			'False Reckoning',
 			'Out of Balance',
 			'Buggy Racer 2027',
@@ -73,11 +73,17 @@ test('sidebar links to the contact page', async ({ page }) => {
 	await expect(page.locator('.sidebar nav a[href="/contact/"]')).toHaveText('Contact');
 });
 
-for (const sub of ['', 'docs/']) {
-	test(`the old /ski-run/${sub} address redirects to /last-lift/${sub}`, async ({ page }) => {
-		// The game is a separate Pages site, so stand in for it here.
-		await page.route('**/last-lift/**', (route) => route.fulfill({ contentType: 'text/html', body: 'game' }));
-		await page.goto(`/ski-run/${sub}index.html?v=1#top`);
-		await page.waitForURL(`**/last-lift/${sub}?v=1#top`);
-	});
+const moved = [
+	{ from: 'ski-run', to: 'last-lift' },
+	{ from: 'spithead', to: 'oceanfarer' },
+];
+for (const { from, to } of moved) {
+	for (const sub of ['', 'docs/']) {
+		test(`the old /${from}/${sub} address redirects to /${to}/${sub}`, async ({ page }) => {
+			// The game is a separate Pages site, so stand in for it here.
+			await page.route(`**/${to}/**`, (route) => route.fulfill({ contentType: 'text/html', body: 'game' }));
+			await page.goto(`/${from}/${sub}index.html?v=1#top`);
+			await page.waitForURL(`**/${to}/${sub}?v=1#top`);
+		});
+	}
 }

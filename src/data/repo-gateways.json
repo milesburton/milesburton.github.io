@@ -180,6 +180,9 @@
 	"nzbair": [
 		"software"
 	],
+	"oceanfarer": [
+		"software"
+	],
 	"OpenWebSDR": [
 		"radio"
 	],
@@ -233,9 +236,6 @@
 	"solax-hybrid-inverter-parser": [
 		"energy",
 		"homelab"
-	],
-	"spithead": [
-		"software"
 	],
 	"sstv-toolkit": [
 		"radio",
