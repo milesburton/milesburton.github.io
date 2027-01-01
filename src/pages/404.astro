@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+---
+
+<Layout title="Page not found" description="There is no page at this address.">
+	<main class="shell">
+		<!-- Games that changed name: send links to their inner pages on to the new address. -->
+		<script is:inline>
+			(() => {
+				const moved = { 'ski-run': 'last-lift', spithead: 'oceanfarer' };
+				const [, name, ...rest] = location.pathname.split('/');
+				if (Object.hasOwn(moved, name)) {
+					location.replace(`/${moved[name]}/${rest.join('/')}${location.search}${location.hash}`);
+				}
+			})();
+		</script>
+		<PageHeader kicker="404" title="Page not found" introMaxWidth="62ch">
+			<Fragment slot="intro">
+				There is no page at this address. It may have moved or been removed. Try the{' '}
+				<a href="/">home page</a>, the <a href="/projects/">projects</a> or the{' '}
+				<a href="/wiki/Main_Page/">notes</a>.
+			</Fragment>
+		</PageHeader>
+	</main>
+</Layout>
