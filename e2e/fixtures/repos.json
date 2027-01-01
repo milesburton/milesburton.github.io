@@ -430,6 +430,17 @@
   },
   {
     "archived": false,
+    "description": "Educational seafaring trading game: hire a crew, load a ship and sail from Portsmouth to Singapore in 1825. Three.js pixel art.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/spithead",
+    "language": "TypeScript",
+    "name": "spithead",
+    "private": false,
+    "pushed_at": "2027-01-01T13:44:55Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
     "description": null,
     "fork": false,
     "html_url": "https://github.com/milesburton/Exploring-warnings",
