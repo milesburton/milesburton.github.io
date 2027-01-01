@@ -39,14 +39,14 @@ test.describe('orderFeatured', () => {
 });
 
 test.describe('homepage featured projects', () => {
-	test('shows VETA, the Arduino library and Ski Run, then the rest by last commit', async ({ page }) => {
+	test('shows VETA, the Arduino library and Last Lift, then the rest by last commit', async ({ page }) => {
 		await page.goto('/');
 		const titles = await page.locator('.featured-card h3').allTextContents();
 		// Order follows e2e/fixtures/last-commits.json.
 		expect(titles).toEqual([
 			'VETA Trading Platform',
 			'Arduino Temperature Control Library',
-			'Ski Run',
+			'Last Lift',
 			'False Reckoning',
 			'Out of Balance',
 			'Buggy Racer 2027',
