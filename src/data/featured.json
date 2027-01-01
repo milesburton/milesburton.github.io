@@ -73,8 +73,8 @@
 		}
 	},
 	{
-		"repo": "spithead",
-		"title": "Spithead",
+		"repo": "oceanfarer",
+		"title": "Oceanfarer",
 		"category": "Game · Education",
 		"description": "An educational trading game set in 1825: hire a crew, load a merchant ship at Portsmouth, and sail her round the Cape to Singapore through storms, rocks and pirates.",
 		"tags": [
@@ -82,8 +82,8 @@
 			"Three.js",
 			"History"
 		],
-		"liveHref": "https://milesburton.com/spithead/",
-		"image": "spithead",
+		"liveHref": "https://milesburton.com/oceanfarer/",
+		"image": "oceanfarer",
 		"imageAlt": "Pixel-art merchant ship at the quay in Cape Town, with Table Mountain behind the houses",
 		"screenshot": null
 	},
