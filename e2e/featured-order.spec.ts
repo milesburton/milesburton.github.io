@@ -86,4 +86,17 @@ for (const { from, to } of moved) {
 			await page.waitForURL(`**/${to}/${sub}?v=1#top`);
 		});
 	}
+
+	test(`an old link to an inner /${from}/ docs page redirects to the same page of /${to}/`, async ({ page }) => {
+		await page.route(`**/${to}/**`, (route) => route.fulfill({ contentType: 'text/html', body: 'game' }));
+		await page.goto(`/${from}/docs/guides/developing/?v=1#top`);
+		await page.waitForURL(`**/${to}/docs/guides/developing/?v=1#top`);
+	});
 }
+
+test('an unknown address shows the not found page', async ({ page }) => {
+	const response = await page.goto('/no-such-page/');
+	expect(response?.status()).toBe(404);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found');
+	await expect(page).toHaveURL(/\/no-such-page\/$/);
+});
