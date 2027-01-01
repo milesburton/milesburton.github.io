@@ -72,6 +72,21 @@
 		}
 	},
 	{
+		"repo": "false-reckoning",
+		"title": "False Reckoning",
+		"category": "Game · Browser",
+		"description": "A short-run sailing game set in the 1490s: cross the Atlantic without knowing how far west you are, keep the crew from mutiny, and get home to tell of it.",
+		"tags": [
+			"TypeScript",
+			"WebGL",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/false-reckoning/",
+		"image": "false-reckoning",
+		"imageAlt": "A wooden sailing ship seen from behind, approaching a hilly coast",
+		"screenshot": null
+	},
+	{
 		"repo": "everborough",
 		"title": "Everborough",
 		"category": "Game · Browser",
@@ -195,24 +210,6 @@
 		"screenshot": {
 			"url": "https://milesburton.com/canopy-raid/",
 			"waitMs": 5000
-		}
-	},
-	{
-		"repo": "aid-airlift",
-		"title": "Somalia Relief Airlift",
-		"category": "Education · Simulation",
-		"description": "A self-playing isometric view of Somalia from the 1992 famine relief airlift to the withdrawal from Mogadishu, built from real data for teaching adults how aid reaches a crisis.",
-		"tags": [
-			"TypeScript",
-			"WebGL",
-			"History"
-		],
-		"liveHref": "https://milesburton.com/aid-airlift/",
-		"image": "aid-airlift",
-		"imageAlt": "Isometric map of Somalia showing relief flights and aid sites",
-		"screenshot": {
-			"url": "https://milesburton.com/aid-airlift/",
-			"waitMs": 15000
 		}
 	},
 	{
