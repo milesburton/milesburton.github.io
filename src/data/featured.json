@@ -73,6 +73,21 @@
 		}
 	},
 	{
+		"repo": "spithead",
+		"title": "Spithead",
+		"category": "Game · Education",
+		"description": "An educational trading game set in 1825: hire a crew, load a merchant ship at Portsmouth, and sail her round the Cape to Singapore through storms, rocks and pirates.",
+		"tags": [
+			"TypeScript",
+			"Three.js",
+			"History"
+		],
+		"liveHref": "https://milesburton.com/spithead/",
+		"image": "spithead",
+		"imageAlt": "Pixel-art merchant ship at the quay in Cape Town, with Table Mountain behind the houses",
+		"screenshot": null
+	},
+	{
 		"repo": "false-reckoning",
 		"title": "False Reckoning",
 		"category": "Game · Browser",
@@ -192,24 +207,6 @@
 		"imageAlt": "Ashen Convoy fleet battle in lunar orbit, seen from an isometric camera",
 		"screenshot": {
 			"url": "https://milesburton.com/ashen-convoy/",
-			"waitMs": 5000
-		}
-	},
-	{
-		"repo": "canopy-raid",
-		"title": "Canopy Raid",
-		"category": "Game · Browser",
-		"description": "A jungle helicopter strike mission presented like a flight simulator, with rules in the spirit of early-90s console strike games. Models are built in code and sound is synthesised.",
-		"tags": [
-			"TypeScript",
-			"WebGL",
-			"Simulation"
-		],
-		"liveHref": "https://milesburton.com/canopy-raid/",
-		"image": "canopy-raid",
-		"imageAlt": "Canopy Raid title screen over a jungle landscape",
-		"screenshot": {
-			"url": "https://milesburton.com/canopy-raid/",
 			"waitMs": 5000
 		}
 	},

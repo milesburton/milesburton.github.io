@@ -47,6 +47,7 @@ test.describe('homepage featured projects', () => {
 			'VETA Trading Platform',
 			'Arduino Temperature Control Library',
 			'Last Lift',
+			'Spithead',
 			'False Reckoning',
 			'Out of Balance',
 			'Buggy Racer 2027',
@@ -56,7 +57,6 @@ test.describe('homepage featured projects', () => {
 			'Hedgerow',
 			'Hexus Archive',
 			'Checkout Simulator',
-			'Canopy Raid',
 			'Ashen Convoy',
 			'esheep',
 		]);
