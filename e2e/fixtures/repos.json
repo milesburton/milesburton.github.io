@@ -430,6 +430,17 @@
   },
   {
     "archived": false,
+    "description": "A weekend's camping in British weather, in one small field. Three.js game: pitch the tent, stay dry, have a holiday anyway.",
+    "fork": false,
+    "html_url": "https://github.com/milesburton/mostly-dry",
+    "language": "TypeScript",
+    "name": "mostly-dry",
+    "private": false,
+    "pushed_at": "2027-01-02T05:45:30Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
     "description": "Educational seafaring trading game: hire a crew, load a ship and sail from Portsmouth to Singapore in 1825. Three.js pixel art.",
     "fork": false,
     "html_url": "https://github.com/milesburton/oceanfarer",

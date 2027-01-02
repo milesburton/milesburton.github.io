@@ -47,6 +47,7 @@ test.describe('homepage featured projects', () => {
 			'VETA Trading Platform',
 			'Arduino Temperature Control Library',
 			'Last Lift',
+			'Mostly Dry',
 			'Oceanfarer',
 			'False Reckoning',
 			'Out of Balance',
@@ -56,7 +57,6 @@ test.describe('homepage featured projects', () => {
 			'Mirelight',
 			'Hedgerow',
 			'Hexus Archive',
-			'Checkout Simulator',
 			'Ashen Convoy',
 			'esheep',
 		]);

@@ -73,6 +73,21 @@
 		}
 	},
 	{
+		"repo": "mostly-dry",
+		"title": "Mostly Dry",
+		"category": "Game · Browser",
+		"description": "A weekend's camping in British weather: choose a pitch, get the tent up before dark, keep a family of four dry, and deal with the sheep in the porch.",
+		"tags": [
+			"TypeScript",
+			"Three.js",
+			"Simulation"
+		],
+		"liveHref": "https://milesburton.com/mostly-dry/",
+		"image": "mostly-dry",
+		"imageAlt": "An orange striped tent and a blue tarp beside a dry stone wall, with a sheep and the family at the door",
+		"screenshot": null
+	},
+	{
 		"repo": "oceanfarer",
 		"title": "Oceanfarer",
 		"category": "Game · Education",
@@ -208,23 +223,6 @@
 		"screenshot": {
 			"url": "https://milesburton.com/ashen-convoy/",
 			"waitMs": 5000
-		}
-	},
-	{
-		"repo": "checkout-simulator",
-		"title": "Checkout Simulator",
-		"category": "Simulation",
-		"description": "A browser simulation of how self-service checkouts affect a supermarket's revenue and customer satisfaction over a whole trading day, with twelve preset scenarios.",
-		"tags": [
-			"TypeScript",
-			"Simulation"
-		],
-		"liveHref": "https://milesburton.com/checkout-simulator/",
-		"image": "checkout-simulator",
-		"imageAlt": "Checkout Simulator showing a supermarket floor with manned and self-service tills",
-		"screenshot": {
-			"url": "https://milesburton.com/checkout-simulator/",
-			"waitMs": 3000
 		}
 	},
 	{
